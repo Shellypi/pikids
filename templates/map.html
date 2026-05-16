@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Karte - PiKids Explorer{% endblock %}
+{% block content %}
+<h2 style="color:var(--accent);margin-bottom:.5rem">🗺️ Alle Orte auf der Karte</h2>
+<p style="color:var(--muted);margin-bottom:1rem">
+  {{ places|length }} Orte im Umkreis von 150km um Fulda
+</p>
+
+<form class="filters" method="get" action="/pikids/map">
+  <select name="category">
+    <option value="" {% if not selected_category %}selected{% endif %}>Alle Kategorien</option>
+    <option value="museum" {% if selected_category == 'museum' %}selected{% endif %}>🎨 Museum</option>
+    <option value="zoo" {% if selected_category == 'zoo' %}selected{% endif %}>🦁 Zoo / Wildpark</option>
+    <option value="playground" {% if selected_category == 'playground' %}selected{% endif %}>🛝 Spielplatz</option>
+    <option value="park" {% if selected_category == 'park' %}selected{% endif %}>🌳 Park</option>
+    <option value="castle" {% if selected_category == 'castle' %}selected{% endif %}>🏰 Burg / Schloss</option>
+    <option value="ruins" {% if selected_category == 'ruins' %}selected{% endif %}>🗿 Ruine</option>
+    <option value="garden" {% if selected_category == 'garden' %}selected{% endif %}>🌻 Garten</option>
+  </select>
+  <button type="submit">Filter</button>
+  {% if selected_category %}<a href="/pikids/map" class="btn-primary" style="text-decoration:none;padding:.3rem .6rem">❌ Filter löschen</a>{% endif %}
+</form>
+
+<div id="map" style="height:70vh;border-radius:12px;margin-top:1rem"></div>
+{% endblock %}
+{% block scripts %}
+<script>
+const map = L.map('map').setView([50.5515, 9.6762], 10);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OSM'
+}).addTo(map);
+
+const emojis = {
+  museum: '🎨', zoo: '🦁', playground: '🛝', park: '🌳',
+  castle: '🏰', ruins: '🗿', garden: '🌻', other: '📍'
+};
+
+const markers = [];
+{% for place in places %}
+{% if place.lat and place.lon %}
+(function() {
+  const m = L.marker([{{ place.lat }}, {{ place.lon }}]).addTo(map);
+  const cat = '{{ place.category }}';
+  const emoji = emojis[cat] || emojis.other;
+  m.bindPopup(
+    '<b>' + emoji + ' {{ place.name }}</b><br>' +
+    '📏 {{ "%.1f"|format(place.distance_m/1000) }} km von Fulda<br>' +
+    '<a href="/pikids/place/{{ place.id }}">📍 Details ansehen</a>'
+  );
+  markers.push(m);
+})();
+{% endif %}
+{% endfor %}
+
+if (markers.length > 1) {
+  const group = new L.featureGroup(markers);
+  map.fitBounds(group.getBounds().pad(0.1));
+}
+</script>
+{% endblock %}

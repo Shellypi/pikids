@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Favoriten - PiKids Explorer{% endblock %}
+{% block content %}
+<h2 style="color:var(--accent2);margin-bottom:.5rem">⭐ Deine Favoriten</h2>
+<p style="color:var(--muted);margin-bottom:1rem">{{ places|length }} Orte gemerkt 🦞</p>
+
+<div class="grid">
+{% for place in places %}
+  <div class="card">
+    <div class="cat">{{ place.category|capitalize }}</div>
+    <h3>{{ place.name }}</h3>
+    <div class="meta">
+      <span class="dist">{{ "%.1f"|format(place.distance_m/1000) }} km</span> von Fulda
+    </div>
+    <div class="actions">
+      <a href="/pikids/place/{{ place.id }}" class="btn-primary">📍 Details</a>
+      <form method="post" action="/pikids/remove-favorite/{{ place.id }}" style="display:inline">
+        <button type="submit" class="btn-fav active">❌ Entfernen</button>
+      </form>
+    </div>
+  </div>
+{% else %}
+  <div style="text-align:center;padding:3rem;color:var(--muted)">
+    <p style="font-size:1.2rem">Noch keine Favoriten! 🦞</p>
+    <p>Durchstöbere die <a href="/pikids/" style="color:var(--accent)">Liste</a> oder die <a href="/pikids/map" style="color:var(--accent)">Karte</a> und klicke auf ⭐ Favorit.</p>
+  </div>
+{% endfor %}
+</div>
+{% endblock %}

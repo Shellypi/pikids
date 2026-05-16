@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %}PiKids Explorer - Ausflugsziele{% endblock %}
+{% block content %}
+<div class="stats">
+  <div class="stat"><b>{{ total }}</b> Orte gefunden</div>
+  {% for c in categories %}
+  <div class="stat"><b>{{ c.cnt }}</b> {{ c.category|capitalize }}</div>
+  {% endfor %}
+</div>
+
+<div class="filters">
+  <form method="get" action="/pikids/" style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
+    <input type="text" name="q" placeholder="🔍 Suchen..." value="{{ search }}">
+    <select name="category">
+      <option value="" {% if not selected_category %}selected{% endif %}>Alle Kategorien</option>
+      <option value="museum" {% if selected_category == 'museum' %}selected{% endif %}>🎨 Museum</option>
+      <option value="science" {% if selected_category == 'science' %}selected{% endif %}>🔬 Science-Center</option>
+      <option value="aviation" {% if selected_category == 'aviation' %}selected{% endif %}>✈️ Aviation</option>
+      <option value="zoo" {% if selected_category == 'zoo' %}selected{% endif %}>🦁 Zoo / Wildpark</option>
+      <option value="playground" {% if selected_category == 'playground' %}selected{% endif %}>🛝 Spielplatz</option>
+      <option value="indoor_play" {% if selected_category == 'indoor_play' %}selected{% endif %}>🏠 Indoor-Spielplatz</option>
+      <option value="park" {% if selected_category == 'park' %}selected{% endif %}>🌳 Park</option>
+      <option value="garden" {% if selected_category == 'garden' %}selected{% endif %}>🌻 Garten</option>
+      <option value="castle" {% if selected_category == 'castle' %}selected{% endif %}>🏰 Burg / Schloss</option>
+      <option value="ruins" {% if selected_category == 'ruins' %}selected{% endif %}>🗿 Ruine</option>
+      <option value="swimming" {% if selected_category == 'swimming' %}selected{% endif %}>🏊 Schwimmbad</option>
+      <option value="water_park" {% if selected_category == 'water_park' %}selected{% endif %}>💦 Wasserpark</option>
+      <option value="climbing" {% if selected_category == 'climbing' %}selected{% endif %}>🧗 Klettern</option>
+    </select>
+    <select name="max_age">
+      <option value="" {% if not max_age %}selected{% endif %}>Alle Altersstufen</option>
+      <option value="3" {% if max_age == '3' %}selected{% endif %}>👶 Bis 3 Jahre</option>
+      <option value="6" {% if max_age == '6' %}selected{% endif %}>🧒 Bis 6 Jahre</option>
+      <option value="12" {% if max_age == '12' %}selected{% endif %}>🧑‍🎓 Bis 12 Jahre</option>
+    </select>
+    <select name="sort">
+      <option value="distance" {% if sort == 'distance' %}selected{% endif %}>📏 Nach Entfernung</option>
+      <option value="name" {% if sort == 'name' %}selected{% endif %}>🔤 Nach Name</option>
+    </select>
+    <label style="display:flex;align-items:center;gap:.3rem;font-size:.85rem;color:var(--muted);cursor:pointer">
+      <input type="checkbox" name="has_website" value="1" {% if has_website %}checked{% endif %}>
+      🌐 Website
+    </label>
+    <label style="display:flex;align-items:center;gap:.3rem;font-size:.85rem;color:var(--muted);cursor:pointer">
+      <input type="checkbox" name="has_images" value="1" {% if has_images %}checked{% endif %}>
+      🖼 Bilder
+    </label>
+    <button type="submit">Filter</button>
+  </form>
+  <label style="display:flex;align-items:center;gap:.3rem;font-size:.9rem;color:var(--muted);cursor:pointer;margin-left:auto">
+    <input type="checkbox" id="show-hidden" style="accent-color:var(--accent)" {% if show_hidden %}checked{% endif %}>
+    Ausgeblendete zeigen
+  </label>
+</div>
+
+<div class="grid" id="place-grid">
+{% for place in places %}
+  <div class="card" data-place-id="{{ place.id }}">
+    <div class="cat">{{ place.category|capitalize }}</div>
+    {% if place.image_url %}
+    <img class="card-img" src="{{ place.image_url }}" alt="{{ place.name }}" loading="lazy"
+         onclick="openLightbox([{url:'{{ place.image_url }}',alt:'{{ place.name }}'}],0)" style="cursor:pointer">
+    {% else %}
+    <div class="card-img" style="display:flex;align-items:center;justify-content:center;height:160px;cursor:pointer"
+         onclick="openLightbox([],0)">
+      <span style="font-size:3rem">{{ {'zoo':'🦁','museum':'🎨','science':'🔬','aviation':'✈️','castle':'🏰','ruins':'🗿','park':'🌳','playground':'🛝','garden':'🌻','swimming':'🏊','water_park':'💦','climbing':'🧗','indoor_play':'🏠','youth_centre':'🧑‍🤝‍🧑'}.get(place.category,'📍') }}</span>
+    </div>
+    {% endif %}
+    <h3>{{ place.name }}</h3>
+    <div class="meta">
+      <span class="dist">{{ "%.1f"|format(place.distance_m/1000) }} km</span> von Fulda
+      {% if place.min_age > 0 or place.max_age < 99 %}
+      <span> | 👶 {{ place.min_age }}-{{ place.max_age }} Jahre</span>
+      {% endif %}
+    </div>
+    {% if place.description %}
+    <p style="font-size:.85rem;color:var(--muted);margin-top:.3rem">{{ place.description[:120] }}{% if place.description|length > 120 %}...{% endif %}</p>
+    {% endif %}
+    <div class="actions">
+      <a href="/pikids/place/{{ place.id }}" class="btn-primary">📍 Details</a>
+      {% if place.id in fav_ids %}
+      <form method="post" action="/pikids/remove-favorite/{{ place.id }}" style="display:inline" data-fav="1">
+        <button type="button" class="btn-fav active" onclick="toggleFav({{ place.id }},this)">❌ Favorit</button>
+      </form>
+      {% else %}
+      <form method="post" action="/pikids/add-favorite/{{ place.id }}" style="display:inline" data-fav="0">
+        <button type="button" class="btn-fav" onclick="toggleFav({{ place.id }},this)">⭐ Favorit</button>
+      </form>
+      {% endif %}
+      {% if place.id in hidden_ids %}
+      <button type="button" class="btn-hide hidden" onclick="toggleHide({{ place.id }},this)">👁 Zeigen</button>
+      {% else %}
+      <button type="button" class="btn-hide" onclick="toggleHide({{ place.id }},this)">🙈 Ausblenden</button>
+      {% endif %}
+    </div>
+  </div>
+{% else %}
+  <p style="text-align:center;color:var(--muted);padding:2rem">Keine Orte gefunden. 🦞</p>
+{% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,4668 @@
+[
+  {
+    "name": "Wirgarten",
+    "lat": 50.5446781,
+    "lon": 9.6546649,
+    "category": "zoo",
+    "distance_m": 1700,
+    "osm_type": "way",
+    "osm_id": 24642832,
+    "tags": {
+      "addr:city": "Fulda",
+      "addr:housenumber": "10",
+      "addr:postcode": "36041",
+      "addr:street": "Sickelser Straße",
+      "fee": "yes",
+      "opening_hours": "Th 13:00-17:00; Fr-Su 10:00-17:00",
+      "operator": "Kinder-Akademie Fulda gGmbH",
+      "phone": "+496611024391",
+      "tourism": "zoo",
+      "website": "https://wirgarten-fulda.de/",
+      "wheelchair": "yes",
+      "wikidata": "Q96249944",
+      "zoo": "enclosure"
+    }
+  },
+  {
+    "name": "Spielplatz des KGV Johannisau-Fulda",
+    "lat": 50.5330715,
+    "lon": 9.6657005,
+    "category": "playground",
+    "distance_m": 2176,
+    "osm_type": "node",
+    "osm_id": 270256168,
+    "tags": {
+      "leisure": "playground",
+      "operator": "KGV Johannisau-Fulda"
+    }
+  },
+  {
+    "name": "Blackhorse Museum",
+    "lat": 50.5436247,
+    "lon": 9.6392563,
+    "category": "museum",
+    "distance_m": 2753,
+    "osm_type": "node",
+    "osm_id": 271937791,
+    "tags": {
+      "addr:city": "Fulda",
+      "addr:country": "DE",
+      "addr:housenumber": "2",
+      "addr:street": "Ernst-Barlach-Straße",
+      "check_date:opening_hours": "2026-01-13",
+      "email": "info@blackhorse-museum.de",
+      "fee": "yes",
+      "level": "1",
+      "opening_hours": "Fr 09:00-13:00; Sa-Th,PH off",
+      "panoramax": "99b90362-39dc-4e00-a6b2-6decb9257efc",
+      "panoramax:0": "7a9821cd-f651-4890-9639-f622abb0203d",
+      "phone": "+496612509518",
+      "tourism": "museum",
+      "website": "https://www.blackhorse-museum.de/",
+      "wikidata": "Q96279241"
+    }
+  },
+  {
+    "name": "Pauls Baum",
+    "lat": 50.5048187,
+    "lon": 9.7041995,
+    "category": "park",
+    "distance_m": 5551,
+    "osm_type": "node",
+    "osm_id": 9037015472,
+    "tags": {
+      "leisure": "park",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "name": "Gräfliche Krähenhütte",
+    "lat": 50.6515598,
+    "lon": 9.5814653,
+    "category": "ruins",
+    "distance_m": 12984,
+    "osm_type": "node",
+    "osm_id": 418877157,
+    "tags": {
+      "building": "yes",
+      "description": "G.G. 1860",
+      "historic": "ruins",
+      "note": "improve me"
+    }
+  },
+  {
+    "name": "Pfundsmuseum",
+    "lat": 50.5506337,
+    "lon": 9.8764729,
+    "category": "museum",
+    "distance_m": 14149,
+    "osm_type": "node",
+    "osm_id": 257527860,
+    "tags": {
+      "addr:city": "Hofbieber",
+      "addr:country": "DE",
+      "addr:housenumber": "1",
+      "addr:postcode": "36145",
+      "addr:street": "Julius-von-Kreyfelt-Straße",
+      "addr:suburb": "Kleinsassen",
+      "alt_name": "Pfunds-Museum",
+      "fee": "yes",
+      "opening_hours": "Apr-Oct Sa,Su 13:00-17:00",
+      "tourism": "museum",
+      "website": "https://www.pfunds-museum.de/",
+      "wikidata": "Q2084472",
+      "wikipedia": "de:Pfundsmuseum"
+    }
+  },
+  {
+    "name": "Schloss Stockhausen",
+    "lat": 50.5635574,
+    "lon": 9.4441525,
+    "category": "castle",
+    "distance_m": 16449,
+    "osm_type": "node",
+    "osm_id": 303369042,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "old_name": "Hermannsburg",
+      "start_date": "1770"
+    }
+  },
+  {
+    "name": "Wildpark Gersfeld",
+    "lat": 50.44009,
+    "lon": 9.940819,
+    "category": "zoo",
+    "distance_m": 22443,
+    "osm_type": "way",
+    "osm_id": 53826743,
+    "tags": {
+      "addr:city": "Gersfeld",
+      "addr:housenumber": "1",
+      "addr:postcode": "36129",
+      "addr:street": "Wildpark",
+      "alt_name": "Tierpark Gersfeld;Wildtierpark Gersfeld",
+      "changing_table": "yes",
+      "dog": "yes",
+      "email": "tourist-info@gersfeld.de",
+      "fee": "yes",
+      "fixme": "Die korrekten Außenmaße des Parks könnten auch besser gemappt werden.",
+      "opening_hours": "Apr-Oct: Mo-Su,PH 09:00-18:00; Nov-Mar: Mo-Su,PH 10:00-16:00",
+      "operator:wikidata": "Q1440716",
+      "payment:cash": "only",
+      "payment:debit_cards": "yes",
+      "phone": "+49 6654 680",
+      "tourism": "zoo",
+      "website": "https://www.wildpark-gersfeld.de/",
+      "wheelchair": "yes",
+      "wikipedia": "de:Wildpark Gersfeld",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Wildpark",
+    "lat": 50.3417017,
+    "lon": 9.5038137,
+    "category": "zoo",
+    "distance_m": 26326,
+    "osm_type": "way",
+    "osm_id": 40437294,
+    "tags": {
+      "landuse": "recreation_ground",
+      "tourism": "zoo",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Der Essbare Garten",
+    "lat": 50.6416246,
+    "lon": 10.0267291,
+    "category": "park",
+    "distance_m": 26695,
+    "osm_type": "node",
+    "osm_id": 12853283374,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Tierpark",
+    "lat": 50.3039847,
+    "lon": 9.7445564,
+    "category": "zoo",
+    "distance_m": 27941,
+    "osm_type": "way",
+    "osm_id": 164517070,
+    "tags": {
+      "tourism": "zoo",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Thüringer Rhönhaus",
+    "lat": 50.5679322,
+    "lon": 10.0721785,
+    "category": "zoo",
+    "distance_m": 28030,
+    "osm_type": "node",
+    "osm_id": 8236935697,
+    "tags": {
+      "fee": "no",
+      "operator": "Lümpert",
+      "tourism": "zoo",
+      "zoo": "petting_zoo"
+    }
+  },
+  {
+    "name": "Auerberghaltestelle",
+    "lat": 50.7235109,
+    "lon": 9.3659883,
+    "category": "ruins",
+    "distance_m": 29062,
+    "osm_type": "node",
+    "osm_id": 766924591,
+    "tags": {
+      "amenity": "shelter",
+      "bench": "yes",
+      "bin": "yes",
+      "building": "yes",
+      "check_date": "2024-08-25",
+      "historic": "ruins",
+      "lit": "no",
+      "shelter_type": "weather_shelter"
+    }
+  },
+  {
+    "name": "Heilpflanzengarten",
+    "lat": 50.8441198,
+    "lon": 9.6822569,
+    "category": "garden",
+    "distance_m": 32544,
+    "osm_type": "node",
+    "osm_id": 8220024352,
+    "tags": {
+      "leisure": "garden",
+      "type": "botanical"
+    }
+  },
+  {
+    "name": "Lehrgarten der Lebensräume",
+    "lat": 50.8442713,
+    "lon": 9.6824074,
+    "category": "garden",
+    "distance_m": 32561,
+    "osm_type": "node",
+    "osm_id": 8198574642,
+    "tags": {
+      "leisure": "garden",
+      "type": "botanical"
+    }
+  },
+  {
+    "name": "Burgruine Landeck",
+    "lat": 50.8257315,
+    "lon": 9.8658162,
+    "category": "castle",
+    "distance_m": 33294,
+    "osm_type": "node",
+    "osm_id": 439204663,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q1012816",
+      "wikimedia_commons": "Category:Burg Landeck (Schenklengsfeld)",
+      "wikipedia": "de:Burg Landeck (Rhön)"
+    }
+  },
+  {
+    "name": "Kinderspielplatz",
+    "lat": 50.7182232,
+    "lon": 10.1176781,
+    "category": "park",
+    "distance_m": 36238,
+    "osm_type": "node",
+    "osm_id": 10130431684,
+    "tags": {
+      "addr:city": "Dermbach",
+      "addr:postcode": "36466",
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Marienkirche",
+    "lat": 50.391566,
+    "lon": 9.2101558,
+    "category": "ruins",
+    "distance_m": 37471,
+    "osm_type": "node",
+    "osm_id": 771849791,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Wildpark",
+    "lat": 50.284249,
+    "lon": 9.3504504,
+    "category": "zoo",
+    "distance_m": 37624,
+    "osm_type": "node",
+    "osm_id": 404311935,
+    "tags": {
+      "opening_hours": "24/7",
+      "tourism": "zoo",
+      "zoo": "enclosure"
+    }
+  },
+  {
+    "name": "Vogelpark Schotten",
+    "lat": 50.512129,
+    "lon": 9.143842,
+    "category": "zoo",
+    "distance_m": 37882,
+    "osm_type": "way",
+    "osm_id": 134198327,
+    "tags": {
+      "barrier": "fence",
+      "email": "info@vogelpark-schotten.de",
+      "fax": "+49 6044 4394",
+      "fence_type": "chain_link",
+      "note": "Einlass bis 17:00 Uhr",
+      "opening_hours": "Mo-Su 10:00-18:00; Nov-Dec off; Jan-Feb off; Mar 01-14 off",
+      "operator": "Schottener Soziale Dienste gemeinnützige GmbH",
+      "phone": "+49 6044 6009144",
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "website": "https://vogelpark-schotten.de/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Königsburg",
+    "lat": 50.4854481,
+    "lon": 10.2076149,
+    "category": "castle",
+    "distance_m": 38281,
+    "osm_type": "node",
+    "osm_id": 283406564,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "name": "Stumpfe Kirche",
+    "lat": 50.3672308,
+    "lon": 9.1943584,
+    "category": "ruins",
+    "distance_m": 39789,
+    "osm_type": "node",
+    "osm_id": 707158948,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Kirchenruine Ruthardtshausen",
+    "lat": 50.5246849,
+    "lon": 9.0734756,
+    "category": "ruins",
+    "distance_m": 42701,
+    "osm_type": "node",
+    "osm_id": 462656974,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Erlebnisbergwerk Merkers",
+    "lat": 50.8209471,
+    "lon": 10.1228172,
+    "category": "museum",
+    "distance_m": 43449,
+    "osm_type": "node",
+    "osm_id": 257424359,
+    "tags": {
+      "addr:city": "Krayenberggemeinde",
+      "addr:country": "DE",
+      "addr:housenumber": "1",
+      "addr:postcode": "36460",
+      "addr:street": "Zufahrtstraße",
+      "addr:suburb": "Merkers",
+      "museum": "history",
+      "operator": "K+S KALI GmbH",
+      "operator:type": "private",
+      "phone": "+49 3695 614101",
+      "toilets:wheelchair": "no",
+      "tourism": "museum",
+      "website": "https://www.erlebnisbergwerk.de",
+      "wheelchair": "no",
+      "wikidata": "Q15051937",
+      "wikipedia": "de:Erlebnisbergwerk Merkers"
+    }
+  },
+  {
+    "name": "Wildpark Klaushof",
+    "lat": 50.2238879,
+    "lon": 10.0397244,
+    "category": "zoo",
+    "distance_m": 44620,
+    "osm_type": "way",
+    "osm_id": 86411637,
+    "tags": {
+      "barrier": "fence",
+      "fee": "yes",
+      "opening_hours": "Apr-Oct PH,Mo-Su 09:00-17:45; Nov-Mar PH,Mo-Su 09:00-16:30",
+      "operator": "Stadt Bad Kissingen",
+      "tourism": "zoo",
+      "wheelchair": "limited",
+      "wikidata": "Q1280090",
+      "wikipedia": "de:Wildpark Klaushof",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Kräutergarten Burgrain",
+    "lat": 50.9486019,
+    "lon": 9.8200161,
+    "category": "garden",
+    "distance_m": 45304,
+    "osm_type": "node",
+    "osm_id": 2799590639,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Multifunktionsplatz Lindenstraße",
+    "lat": 50.9537584,
+    "lon": 9.8136562,
+    "category": "park",
+    "distance_m": 45766,
+    "osm_type": "node",
+    "osm_id": 13381195599,
+    "tags": {
+      "addr:city": "Bebra",
+      "addr:postcode": "36179",
+      "addr:street": "Lindenstraße",
+      "leisure": "park",
+      "opening_hours": "24/7",
+      "operator": "Stadt Bebra",
+      "operator:type": "public"
+    }
+  },
+  {
+    "name": "Burg Wallenstein",
+    "lat": 50.9511272,
+    "lon": 9.4937781,
+    "category": "castle",
+    "distance_m": 46257,
+    "osm_type": "node",
+    "osm_id": 469846991,
+    "tags": {
+      "addr:city": "Knüllwald",
+      "addr:country": "DE",
+      "addr:housenumber": "35",
+      "addr:postcode": "34593",
+      "addr:street": "Burgstraße",
+      "castle_type": "defensive",
+      "contact:website": "https://burgwallenstein.de/",
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q1015566",
+      "wikipedia": "de:Burg Wallenstein"
+    }
+  },
+  {
+    "name": "Schafskirche",
+    "lat": 50.3777982,
+    "lon": 9.0774625,
+    "category": "ruins",
+    "distance_m": 46573,
+    "osm_type": "node",
+    "osm_id": 541006181,
+    "tags": {
+      "historic": "ruins",
+      "wikidata": "Q2230178"
+    }
+  },
+  {
+    "name": "Engelsburg",
+    "lat": 50.5630673,
+    "lon": 9.0115449,
+    "category": "ruins",
+    "distance_m": 46972,
+    "osm_type": "node",
+    "osm_id": 588155973,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Grenzmuseum",
+    "lat": 50.4835601,
+    "lon": 10.3356481,
+    "category": "museum",
+    "distance_m": 47231,
+    "osm_type": "node",
+    "osm_id": 316064011,
+    "tags": {
+      "fee": "no",
+      "opening_hours": "24/7",
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Ruhebank",
+    "lat": 50.4638896,
+    "lon": 9.0222492,
+    "category": "park",
+    "distance_m": 47261,
+    "osm_type": "node",
+    "osm_id": 10690736428,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Wildpark Büdingen",
+    "lat": 50.3058157,
+    "lon": 9.1261085,
+    "category": "zoo",
+    "distance_m": 47587,
+    "osm_type": "way",
+    "osm_id": 25362059,
+    "tags": {
+      "addr:city": "Büdingen",
+      "addr:housenumber": "2",
+      "addr:postcode": "63654",
+      "addr:street": "Am Eckartswäldchen",
+      "barrier": "fence",
+      "opening_hours": "Mo-Su,PH 00:00-00:00",
+      "operator": "Wildpark e.V. Büdingen",
+      "tourism": "zoo",
+      "website": "www.wildpark-buedingen.de/wildpark",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Kletterwand",
+    "lat": 50.1958321,
+    "lon": 10.0623257,
+    "category": "playground",
+    "distance_m": 48099,
+    "osm_type": "node",
+    "osm_id": 283455449,
+    "tags": {
+      "access": "yes",
+      "leisure": "playground",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "name": "Burgruine Botenlauben",
+    "lat": 50.1884805,
+    "lon": 10.0871817,
+    "category": "ruins",
+    "distance_m": 49786,
+    "osm_type": "node",
+    "osm_id": 520885041,
+    "tags": {
+      "historic": "ruins",
+      "wikidata": "Q320285",
+      "wikipedia": "de:Burgruine Botenlauben"
+    }
+  },
+  {
+    "name": "Ruine Neuscheuer",
+    "lat": 50.099468,
+    "lon": 9.7062749,
+    "category": "ruins",
+    "distance_m": 50305,
+    "osm_type": "node",
+    "osm_id": 318655627,
+    "tags": {
+      "historic": "ruins",
+      "wikidata": "Q41343537"
+    }
+  },
+  {
+    "name": "Wildpark Rotenburg",
+    "lat": 51.0061197,
+    "lon": 9.7396496,
+    "category": "zoo",
+    "distance_m": 50752,
+    "osm_type": "node",
+    "osm_id": 2196245532,
+    "tags": {
+      "check_date:opening_hours": "2022-06-18",
+      "opening_hours:signed": "no",
+      "tourism": "zoo",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Rotes Schloss",
+    "lat": 50.1143495,
+    "lon": 9.8894378,
+    "category": "castle",
+    "distance_m": 50907,
+    "osm_type": "node",
+    "osm_id": 307039945,
+    "tags": {
+      "addr:city": "Hammelburg",
+      "addr:country": "DE",
+      "addr:housenumber": "6",
+      "addr:postcode": "97762",
+      "addr:street": "Kirchgasse",
+      "historic": "castle",
+      "wheelchair": "limited",
+      "wikidata": "Q1738238"
+    }
+  },
+  {
+    "name": "Meininger Zweiradmuseum",
+    "lat": 50.5970017,
+    "lon": 10.3970697,
+    "category": "museum",
+    "distance_m": 51156,
+    "osm_type": "node",
+    "osm_id": 299476184,
+    "tags": {
+      "addr:city": "Meiningen",
+      "addr:housenumber": "144",
+      "addr:postcode": "98617",
+      "addr:street": "Landsberger Straße",
+      "opening_hours": "We,Su 13:00-16:00; Sa 10:00-16:00",
+      "operator": "Meininger Zweirad Museum e.V.",
+      "tourism": "museum",
+      "website": "http://www.mzm-ev.de/",
+      "wikidata": "Q115471097"
+    }
+  },
+  {
+    "name": "Rodenburg (Alter Turm)",
+    "lat": 51.0110526,
+    "lon": 9.7354202,
+    "category": "ruins",
+    "distance_m": 51273,
+    "osm_type": "node",
+    "osm_id": 285904919,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "loc_name": "Ruine Rodenberg",
+      "ruins": "yes",
+      "wikidata": "Q1015479",
+      "wikimedia_commons": "Category:Burgruine Rodenberg (Rotenburg an der Fulda)",
+      "wikipedia": "de:Burgruine Rodenberg"
+    }
+  },
+  {
+    "name": "Kloster Konradsdorf",
+    "lat": 50.3446135,
+    "lon": 9.0236444,
+    "category": "ruins",
+    "distance_m": 51614,
+    "osm_type": "node",
+    "osm_id": 353343728,
+    "tags": {
+      "historic": "ruins",
+      "source": "http://de.wikipedia.org/wiki/Kloster_Konradsdorf"
+    }
+  },
+  {
+    "name": "Geflügelpark GZV Obersuhl",
+    "lat": 50.955145,
+    "lon": 10.0412401,
+    "category": "zoo",
+    "distance_m": 51713,
+    "osm_type": "way",
+    "osm_id": 111508735,
+    "tags": {
+      "tourism": "zoo",
+      "wheelchair": "no",
+      "zoo": "birds"
+    }
+  },
+  {
+    "name": "Museum für Brauchtum",
+    "lat": 50.7593683,
+    "lon": 10.3386574,
+    "category": "museum",
+    "distance_m": 52108,
+    "osm_type": "node",
+    "osm_id": 295345752,
+    "tags": {
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Erholungs- und Freizeitanlage \"Buchholzbrücke\"",
+    "lat": 50.7199726,
+    "lon": 8.982777,
+    "category": "park",
+    "distance_m": 52371,
+    "osm_type": "node",
+    "osm_id": 9965339398,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Radio Museum",
+    "lat": 50.1897798,
+    "lon": 9.1986028,
+    "category": "museum",
+    "distance_m": 52582,
+    "osm_type": "node",
+    "osm_id": 356045437,
+    "tags": {
+      "addr:city": "Linsengericht",
+      "addr:housenumber": "6-8",
+      "addr:postcode": "63589",
+      "addr:street": "Florianstraße",
+      "addr:suburb": "Altenhaßlau",
+      "operator": "Radio Museum Linsengericht e.V.",
+      "phone": "+49 6051 7869569",
+      "tourism": "museum",
+      "website": "https://radio-museum.de/",
+      "wikidata": "Q108198560"
+    }
+  },
+  {
+    "name": "Tierpark",
+    "lat": 50.1724488,
+    "lon": 9.2290808,
+    "category": "zoo",
+    "distance_m": 52746,
+    "osm_type": "node",
+    "osm_id": 2250129018,
+    "tags": {
+      "tourism": "zoo"
+    }
+  },
+  {
+    "name": "Wohnturm Donop",
+    "lat": 50.562547,
+    "lon": 10.4247965,
+    "category": "ruins",
+    "distance_m": 52896,
+    "osm_type": "node",
+    "osm_id": 625618391,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Tannenburg",
+    "lat": 51.008483,
+    "lon": 9.9500466,
+    "category": "castle",
+    "distance_m": 54343,
+    "osm_type": "node",
+    "osm_id": 458856032,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "website": "http://www.tannenburg.de/",
+      "wikidata": "Q1014205",
+      "wikipedia": "de:Burg Tannenberg (Nentershausen)"
+    }
+  },
+  {
+    "name": "Schutzhütte",
+    "lat": 50.6957843,
+    "lon": 8.9366761,
+    "category": "park",
+    "distance_m": 54582,
+    "osm_type": "node",
+    "osm_id": 7816745925,
+    "tags": {
+      "leisure": "park",
+      "operator": "Vereinsgemeinschaft Rüddingshausen"
+    }
+  },
+  {
+    "name": "Heimatmuseum Poppenlauer",
+    "lat": 50.2133273,
+    "lon": 10.2347562,
+    "category": "museum",
+    "distance_m": 54608,
+    "osm_type": "node",
+    "osm_id": 272440353,
+    "tags": {
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Slorburg",
+    "lat": 50.0567801,
+    "lon": 9.6976555,
+    "category": "castle",
+    "distance_m": 55028,
+    "osm_type": "node",
+    "osm_id": 303340523,
+    "tags": {
+      "castle_type": "defensive",
+      "fixme": "Burg ist bereits als Fläche verzeichnet. Ist das eventuell eine Informationstafel? (inscription)",
+      "historic": "castle",
+      "inscription": "Bodendenkmal Slorburg 1243 geschleift",
+      "ruins": "yes"
+    }
+  },
+  {
+    "name": "Brummstein",
+    "lat": 50.0730743,
+    "lon": 9.4676177,
+    "category": "park",
+    "distance_m": 55218,
+    "osm_type": "node",
+    "osm_id": 3477124079,
+    "tags": {
+      "leisure": "park",
+      "note": "Brummstein"
+    }
+  },
+  {
+    "name": "Alter Domänenfriedhof Cornberg",
+    "lat": 51.0440223,
+    "lon": 9.8629729,
+    "category": "park",
+    "distance_m": 56321,
+    "osm_type": "node",
+    "osm_id": 12851082190,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Tierpark Bad Liebenstein",
+    "lat": 50.820918,
+    "lon": 10.3549062,
+    "category": "zoo",
+    "distance_m": 56425,
+    "osm_type": "way",
+    "osm_id": 129108737,
+    "tags": {
+      "addr:city": "Bad Liebenstein",
+      "addr:housenumber": "14",
+      "addr:postcode": "36448",
+      "addr:street": "Elisabethpark",
+      "fee": "yes",
+      "opening_hours": "Mo-Su 09:00-18:00 open \"summer half year\"; Mo-Su 09:00-17:00 open \"winter half year\"",
+      "tourism": "zoo",
+      "website": "https://www.tierpark-bad-liebenstein.de/",
+      "wheelchair": "no",
+      "wikidata": "Q1315270",
+      "wikipedia": "de:Tierpark Bad Liebenstein"
+    }
+  },
+  {
+    "name": "Downhill - Park. Startrampe",
+    "lat": 50.0529358,
+    "lon": 9.4688496,
+    "category": "park",
+    "distance_m": 57357,
+    "osm_type": "node",
+    "osm_id": 3477131512,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Schloss Greifenstein",
+    "lat": 50.0497854,
+    "lon": 9.8677581,
+    "category": "castle",
+    "distance_m": 57419,
+    "osm_type": "node",
+    "osm_id": 301846462,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q2241272"
+    }
+  },
+  {
+    "name": "Friedhofskapelle",
+    "lat": 50.6091526,
+    "lon": 10.4875857,
+    "category": "museum",
+    "distance_m": 57647,
+    "osm_type": "node",
+    "osm_id": 287968047,
+    "tags": {
+      "amenity": "place_of_worship",
+      "religion": "christian",
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Echzeller Burg",
+    "lat": 50.3912964,
+    "lon": 8.8880971,
+    "category": "castle",
+    "distance_m": 58551,
+    "osm_type": "node",
+    "osm_id": 269455758,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "wikidata": "Q16831157",
+      "wikipedia": "de:Echzeller Burg"
+    }
+  },
+  {
+    "name": "Vereinsring Halle",
+    "lat": 50.0487948,
+    "lon": 9.9283783,
+    "category": "park",
+    "distance_m": 58694,
+    "osm_type": "node",
+    "osm_id": 4244396471,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Schloß Bingenheim",
+    "lat": 50.3732451,
+    "lon": 8.8942556,
+    "category": "castle",
+    "distance_m": 58791,
+    "osm_type": "node",
+    "osm_id": 420287235,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q2240289",
+      "wikipedia": "de:Schloss Bingenheim"
+    }
+  },
+  {
+    "name": "Kützberger Wartturm",
+    "lat": 50.0863184,
+    "lon": 10.0953065,
+    "category": "ruins",
+    "distance_m": 59670,
+    "osm_type": "node",
+    "osm_id": 444492746,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Wasserschloss",
+    "lat": 50.2003501,
+    "lon": 10.3183901,
+    "category": "castle",
+    "distance_m": 59984,
+    "osm_type": "node",
+    "osm_id": 571102143,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "name": "Heimatmuseum Lich",
+    "lat": 50.5201188,
+    "lon": 8.8193583,
+    "category": "museum",
+    "distance_m": 60658,
+    "osm_type": "node",
+    "osm_id": 338965778,
+    "tags": {
+      "addr:city": "Lich",
+      "addr:country": "DE",
+      "addr:housenumber": "4",
+      "addr:postcode": "35423",
+      "addr:street": "Kirchenplatz",
+      "opening_hours": "01.03.-31.10.: SA 14-16 / SO 10:30-12",
+      "phone": "+49 6404 806100",
+      "tourism": "museum",
+      "wheelchair": "no",
+      "wikidata": "Q76634006"
+    }
+  },
+  {
+    "name": "Burg Nordeck",
+    "lat": 50.6925652,
+    "lon": 8.8428567,
+    "category": "castle",
+    "distance_m": 60847,
+    "osm_type": "node",
+    "osm_id": 393440445,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "toilets:wheelchair": "no",
+      "wheelchair": "no",
+      "wikidata": "Q1013343",
+      "wikipedia": "de:Burg Nordeck"
+    }
+  },
+  {
+    "name": "Schloss Stolberg",
+    "lat": 50.6201171,
+    "lon": 10.5327451,
+    "category": "castle",
+    "distance_m": 60951,
+    "osm_type": "node",
+    "osm_id": 316252077,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q18175150",
+      "wikipedia": "de:Schloss Stolberg (Schwarza)"
+    }
+  },
+  {
+    "name": "Hortus Andersgarten",
+    "lat": 50.9932666,
+    "lon": 10.1904659,
+    "category": "garden",
+    "distance_m": 61000,
+    "osm_type": "node",
+    "osm_id": 9788977547,
+    "tags": {
+      "access": "permissive",
+      "garden:type": "residential",
+      "leisure": "garden",
+      "operator": "Nabu"
+    }
+  },
+  {
+    "name": "Barfußpfad",
+    "lat": 50.4019644,
+    "lon": 8.8372785,
+    "category": "garden",
+    "distance_m": 61649,
+    "osm_type": "node",
+    "osm_id": 9405150132,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Heimatmuseum",
+    "lat": 50.1736734,
+    "lon": 9.0370957,
+    "category": "museum",
+    "distance_m": 61806,
+    "osm_type": "node",
+    "osm_id": 276695131,
+    "tags": {
+      "addr:city": "Langenselbold",
+      "addr:housenumber": "2",
+      "addr:postcode": "63505",
+      "addr:street": "Schloßpark",
+      "air_conditioning": "no",
+      "changing_table": "no",
+      "email": "info@heimatmuseum-langenselbold.de",
+      "fee": "no",
+      "museum": "local_history",
+      "operator": "Verein für Geschichte und Heimatkunde Langenselbold 1972 e.V.",
+      "toilets": "yes",
+      "tourism": "museum",
+      "website": "https://heimatmuseum-langenselbold.de",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Lohrer Galgen",
+    "lat": 49.9979326,
+    "lon": 9.5598249,
+    "category": "ruins",
+    "distance_m": 62103,
+    "osm_type": "node",
+    "osm_id": 732834690,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Ruine Wildberg",
+    "lat": 50.2391796,
+    "lon": 10.4185447,
+    "category": "ruins",
+    "distance_m": 63045,
+    "osm_type": "node",
+    "osm_id": 501849811,
+    "tags": {
+      "alt_name": "Burgruine Wildberg",
+      "historic": "ruins",
+      "image": "https://commons.wikimedia.org/wiki/File:WilldbergSign.jpg",
+      "ref:BLfD": "D-6-73-457-1",
+      "ruins": "yes",
+      "wikidata": "Q2175493",
+      "wikimedia_commons": "Category:Ruine Wildberg (Haßberge)"
+    }
+  },
+  {
+    "name": "Wildpark Klosterwald",
+    "lat": 50.4940457,
+    "lon": 8.7871073,
+    "category": "zoo",
+    "distance_m": 63178,
+    "osm_type": "way",
+    "osm_id": 92795912,
+    "tags": {
+      "fee": "yes",
+      "opening_hours": "Mo-Su 10:00-18:00",
+      "tourism": "zoo",
+      "wheelchair": "yes",
+      "wikidata": "Q20666027",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Schloss Marisfeld",
+    "lat": 50.5557209,
+    "lon": 10.5724968,
+    "category": "castle",
+    "distance_m": 63322,
+    "osm_type": "node",
+    "osm_id": 678296874,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q86964781"
+    }
+  },
+  {
+    "name": "Laurentiuskapelle",
+    "lat": 50.587005,
+    "lon": 10.5740689,
+    "category": "ruins",
+    "distance_m": 63533,
+    "osm_type": "node",
+    "osm_id": 414186718,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Kleintierpark",
+    "lat": 50.5585564,
+    "lon": 8.7751238,
+    "category": "zoo",
+    "distance_m": 63663,
+    "osm_type": "way",
+    "osm_id": 137572704,
+    "tags": {
+      "fee": "no",
+      "opening_hours": "Apr-Oct: Mo-Su,PH 09:00-19:00",
+      "operator": "Kleintierzuchtverein H 108 Steinbach e.V.",
+      "tourism": "zoo",
+      "website": "https://kleintierpark-fernwald.de/",
+      "wheelchair": "limited",
+      "zoo": "petting_zoo"
+    }
+  },
+  {
+    "name": "Dorfplatz Niedersteinbach",
+    "lat": 50.0860677,
+    "lon": 9.1514333,
+    "category": "park",
+    "distance_m": 63767,
+    "osm_type": "node",
+    "osm_id": 12305510571,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Schloss Södel",
+    "lat": 50.3957926,
+    "lon": 8.8032575,
+    "category": "ruins",
+    "distance_m": 64157,
+    "osm_type": "node",
+    "osm_id": 496485833,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Burgruine Wiesenburg",
+    "lat": 50.0618674,
+    "lon": 10.1736507,
+    "category": "castle",
+    "distance_m": 64898,
+    "osm_type": "node",
+    "osm_id": 278317011,
+    "tags": {
+      "castle_type": "defensive",
+      "description": "Only One Tower is Left",
+      "historic": "castle",
+      "ruins": "yes",
+      "wheelchair": "limited",
+      "wikidata": "Q1015584",
+      "wikimedia_commons": "Category:Burg Wiesenburg",
+      "wikipedia": "de:Burgruine Wiesenburg"
+    }
+  },
+  {
+    "name": "Steinkreis",
+    "lat": 49.9660116,
+    "lon": 9.6351483,
+    "category": "ruins",
+    "distance_m": 65165,
+    "osm_type": "node",
+    "osm_id": 708117312,
+    "tags": {
+      "access": "yes",
+      "description": "Fast vollständiger Kreis aus mehreren Lagen bearbeiteter Sandsteinen. Unklare Datierung zu Zuordnung. In direkter Nachbarschaft zu offensichtlich geöffneten Hügelgräbern Infotafel.",
+      "historic": "ruins",
+      "note": "Hier wurde mehrere Tage im Auftrag vom Landesamt für Denkmalpflege untersucht. Das es sich nicht um ein Grab handelt gilt als weitgehend sicher. Im Raum steht das es sich um eine ehemalige Richtstätte (Mittelalter) handelt."
+    }
+  },
+  {
+    "name": "Lutherhaus",
+    "lat": 50.9732655,
+    "lon": 10.3201572,
+    "category": "museum",
+    "distance_m": 65200,
+    "osm_type": "node",
+    "osm_id": 48930320,
+    "tags": {
+      "addr:country": "DE",
+      "fee": "yes",
+      "opening_hours": "Tu-Su 10:00-17:00",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "http://lutherhaus-eisenach.de",
+      "wheelchair": "limited",
+      "wikidata": "Q1877893"
+    }
+  },
+  {
+    "name": "Burg Rauschenberg",
+    "lat": 50.8825249,
+    "lon": 8.9098623,
+    "category": "castle",
+    "distance_m": 65315,
+    "osm_type": "node",
+    "osm_id": 610961408,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "start_date": "1219",
+      "wikidata": "Q1013596",
+      "wikipedia": "de:Burg Rauschenberg (Hessen)"
+    }
+  },
+  {
+    "name": "Heimatmuseum",
+    "lat": 50.1549846,
+    "lon": 8.9943108,
+    "category": "museum",
+    "distance_m": 65454,
+    "osm_type": "node",
+    "osm_id": 261021763,
+    "tags": {
+      "description": "ehem. Wasserburg",
+      "fee": "yes",
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Baum",
+    "lat": 50.4393381,
+    "lon": 8.7600103,
+    "category": "park",
+    "distance_m": 65996,
+    "osm_type": "node",
+    "osm_id": 9137253901,
+    "tags": {
+      "colour": "brown",
+      "leisure": "park",
+      "material": "wood",
+      "seats": "3"
+    }
+  },
+  {
+    "name": "Steinsburgmuseum",
+    "lat": 50.3994457,
+    "lon": 10.5910798,
+    "category": "museum",
+    "distance_m": 66911,
+    "osm_type": "node",
+    "osm_id": 315900831,
+    "tags": {
+      "addr:city": "Römhild",
+      "addr:housenumber": "8",
+      "addr:postcode": "98630",
+      "addr:street": "Waldhaussiedlung",
+      "opening_hours": "Tu-Su 09:00-17:00",
+      "tourism": "museum",
+      "website": "https://steinsburgmuseum.de/",
+      "wheelchair": "no",
+      "wikidata": "Q2341562"
+    }
+  },
+  {
+    "name": "Schloß Assenheim",
+    "lat": 50.298532,
+    "lon": 8.8171972,
+    "category": "castle",
+    "distance_m": 67038,
+    "osm_type": "node",
+    "osm_id": 290735619,
+    "tags": {
+      "historic": "castle",
+      "wheelchair": "no",
+      "wikidata": "Q2240095"
+    }
+  },
+  {
+    "name": "Farnschlucht",
+    "lat": 50.8006151,
+    "lon": 8.80983,
+    "category": "garden",
+    "distance_m": 67041,
+    "osm_type": "node",
+    "osm_id": 771257622,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Frühlingswald",
+    "lat": 50.7997297,
+    "lon": 8.8083943,
+    "category": "garden",
+    "distance_m": 67093,
+    "osm_type": "node",
+    "osm_id": 771257672,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Keltengarten",
+    "lat": 50.8034943,
+    "lon": 8.8108768,
+    "category": "garden",
+    "distance_m": 67105,
+    "osm_type": "node",
+    "osm_id": 4061751234,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Heil- und Nutzpflanzen",
+    "lat": 50.8020865,
+    "lon": 8.8094553,
+    "category": "garden",
+    "distance_m": 67132,
+    "osm_type": "node",
+    "osm_id": 771257641,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Rhododendron",
+    "lat": 50.7993092,
+    "lon": 8.8074888,
+    "category": "garden",
+    "distance_m": 67132,
+    "osm_type": "node",
+    "osm_id": 771257666,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Systematische Abteilung",
+    "lat": 50.8030239,
+    "lon": 8.8096973,
+    "category": "garden",
+    "distance_m": 67159,
+    "osm_type": "node",
+    "osm_id": 771257656,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Burg Wonnecken",
+    "lat": 50.2237025,
+    "lon": 8.8803085,
+    "category": "castle",
+    "distance_m": 67173,
+    "osm_type": "node",
+    "osm_id": 274641104,
+    "tags": {
+      "access": "private",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "image": "File:Burgtor Windecken.jpg",
+      "wikidata": "Q1014626",
+      "wikimedia_commons": "Category:Burg Windecken",
+      "wikipedia": "de:Burg Windecken"
+    }
+  },
+  {
+    "name": "Alpinum",
+    "lat": 50.8010505,
+    "lon": 8.8079256,
+    "category": "garden",
+    "distance_m": 67183,
+    "osm_type": "node",
+    "osm_id": 771257669,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Biologische Gruppen",
+    "lat": 50.8044229,
+    "lon": 8.8095446,
+    "category": "garden",
+    "distance_m": 67233,
+    "osm_type": "node",
+    "osm_id": 771257644,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Arboretum",
+    "lat": 50.8039006,
+    "lon": 8.8086774,
+    "category": "garden",
+    "distance_m": 67265,
+    "osm_type": "node",
+    "osm_id": 771257659,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Waschbären",
+    "lat": 50.8030523,
+    "lon": 8.8079336,
+    "category": "zoo",
+    "distance_m": 67274,
+    "osm_type": "node",
+    "osm_id": 4061751235,
+    "tags": {
+      "tourism": "zoo"
+    }
+  },
+  {
+    "name": "Arboretum",
+    "lat": 50.8053064,
+    "lon": 8.8094553,
+    "category": "garden",
+    "distance_m": 67279,
+    "osm_type": "node",
+    "osm_id": 771257647,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Daniel-Martin-Haus",
+    "lat": 50.8999647,
+    "lon": 8.8858254,
+    "category": "museum",
+    "distance_m": 67801,
+    "osm_type": "node",
+    "osm_id": 386035588,
+    "tags": {
+      "tourism": "museum",
+      "website": "http://www.ak-schwabendorf.de/museum.htm"
+    }
+  },
+  {
+    "name": "Oberburg Staufenberg",
+    "lat": 50.6649643,
+    "lon": 8.7283136,
+    "category": "castle",
+    "distance_m": 68070,
+    "osm_type": "node",
+    "osm_id": 265639434,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q225611",
+      "wikipedia": "de:Burg Staufenberg (Hessen)"
+    }
+  },
+  {
+    "name": "Thron",
+    "lat": 49.9423155,
+    "lon": 9.8046807,
+    "category": "garden",
+    "distance_m": 68348,
+    "osm_type": "node",
+    "osm_id": 7101787243,
+    "tags": {
+      "access": "private",
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Ruine Lange Bahn",
+    "lat": 50.5783798,
+    "lon": 10.643148,
+    "category": "ruins",
+    "distance_m": 68361,
+    "osm_type": "node",
+    "osm_id": 430482954,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Burgsinner Schloss",
+    "lat": 49.942206,
+    "lon": 9.8572376,
+    "category": "castle",
+    "distance_m": 68959,
+    "osm_type": "node",
+    "osm_id": 299743344,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q41342740"
+    }
+  },
+  {
+    "name": "St. Anne Kapelle",
+    "lat": 50.608424,
+    "lon": 10.6501373,
+    "category": "ruins",
+    "distance_m": 69058,
+    "osm_type": "node",
+    "osm_id": 331774039,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Kastell Holzheimer Unterwald",
+    "lat": 50.4997933,
+    "lon": 8.6993921,
+    "category": "ruins",
+    "distance_m": 69290,
+    "osm_type": "node",
+    "osm_id": 39332517,
+    "tags": {
+      "historic": "ruins",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "name": "Schloss Weiler",
+    "lat": 49.984415,
+    "lon": 9.2658127,
+    "category": "castle",
+    "distance_m": 69473,
+    "osm_type": "node",
+    "osm_id": 261570311,
+    "tags": {
+      "addr:housenumber": "1",
+      "addr:place": "Weiler",
+      "castle_type": "manor",
+      "historic": "castle",
+      "wikidata": "Q41290735",
+      "wikimedia_commons": "Category:Schloss Weiler (Bessenbach)",
+      "wikipedia": "de:Schloss Weiler (Bessenbach)"
+    }
+  },
+  {
+    "name": "Quellgarten",
+    "lat": 50.5938338,
+    "lon": 8.6852667,
+    "category": "garden",
+    "distance_m": 70139,
+    "osm_type": "node",
+    "osm_id": 2815572013,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Wissenschaftsgärten",
+    "lat": 50.5904073,
+    "lon": 8.6841065,
+    "category": "garden",
+    "distance_m": 70198,
+    "osm_type": "node",
+    "osm_id": 2815572017,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Garten",
+    "lat": 50.2041137,
+    "lon": 8.8476295,
+    "category": "park",
+    "distance_m": 70314,
+    "osm_type": "node",
+    "osm_id": 12989069743,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Barfusspfad",
+    "lat": 50.366927,
+    "lon": 8.7254187,
+    "category": "park",
+    "distance_m": 70365,
+    "osm_type": "node",
+    "osm_id": 5548711648,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Altes Schloß Büdesheim",
+    "lat": 50.2142698,
+    "lon": 8.8355243,
+    "category": "castle",
+    "distance_m": 70419,
+    "osm_type": "node",
+    "osm_id": 272264804,
+    "tags": {
+      "historic": "castle",
+      "website": "https://de.m.wikipedia.org/wiki/Altes_Schloss_B%C3%BCdesheim",
+      "wheelchair": "limited",
+      "wikidata": "Q439573",
+      "wikimedia_commons": "Category:Altes Schloss Büdesheim",
+      "wikipedia": "de:Altes Schloss Büdesheim"
+    }
+  },
+  {
+    "name": "Stadtmuseum in der Beschußanstalt",
+    "lat": 50.6566254,
+    "lon": 10.6606854,
+    "category": "museum",
+    "distance_m": 70453,
+    "osm_type": "node",
+    "osm_id": 298753028,
+    "tags": {
+      "addr:city": "Zella-Mehlis",
+      "addr:housenumber": "25",
+      "addr:postcode": "98544",
+      "addr:street": "Anspelstraße",
+      "phone": "+49 3682 464730",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "https://museum.gumv.de/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Museum Hochzeitshaus Fritzlar",
+    "lat": 51.1317704,
+    "lon": 9.2720729,
+    "category": "museum",
+    "distance_m": 70491,
+    "osm_type": "node",
+    "osm_id": 270756519,
+    "tags": {
+      "addr:city": "Fritzlar",
+      "addr:housenumber": "6-8",
+      "addr:postcode": "34560",
+      "addr:street": "Am Hochzeitshaus",
+      "fee": "yes",
+      "opening_hours": "Tu-Su 12:00-16:30",
+      "operator": "Stiftung Museum Fritzlar",
+      "phone": "+49 5622 9179206",
+      "tourism": "museum",
+      "website": "https://www.museum-hochzeitshaus.de",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Museum für Gießen",
+    "lat": 50.5869095,
+    "lon": 8.6765531,
+    "category": "museum",
+    "distance_m": 70711,
+    "osm_type": "node",
+    "osm_id": 291099394,
+    "tags": {
+      "contact:mastodon": "@museumfuergiessen@hessen.social",
+      "contact:website": "https://www.giessen.de/museum",
+      "fee": "no",
+      "opening_hours": "Tu-Su 11:00-18:00",
+      "tourism": "museum",
+      "wheelchair": "no",
+      "wikidata": "Q1225099"
+    }
+  },
+  {
+    "name": "Natur- und Umweltgarten Reichelshof",
+    "lat": 50.0467509,
+    "lon": 10.2823641,
+    "category": "garden",
+    "distance_m": 70734,
+    "osm_type": "node",
+    "osm_id": 631973976,
+    "tags": {
+      "leisure": "garden",
+      "opening_hours": "Mo-Fr 08:00-16:00; Sa-Su off",
+      "operator": "BSI e.V."
+    }
+  },
+  {
+    "name": "Brackeborn",
+    "lat": 50.7132271,
+    "lon": 8.6974998,
+    "category": "ruins",
+    "distance_m": 71334,
+    "osm_type": "node",
+    "osm_id": 246806859,
+    "tags": {
+      "access": "yes",
+      "denomination": "catholic",
+      "description": "ehemalige Wallfahrtskapelle St. Anna - Brackeborn",
+      "disused:amenity": "place_of_worship",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "religion": "christian",
+      "ruins": "church",
+      "toilets:wheelchair": "no",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Fahrzeugmuseum Suhl",
+    "lat": 50.6101942,
+    "lon": 10.6872625,
+    "category": "museum",
+    "distance_m": 71685,
+    "osm_type": "node",
+    "osm_id": 361133609,
+    "tags": {
+      "addr:city": "Suhl",
+      "addr:country": "DE",
+      "addr:housenumber": "7",
+      "addr:postcode": "98527",
+      "addr:street": "Friedrich-König-Straße",
+      "contact:phone": "+49 3681 705 004",
+      "contact:website": "https://fahrzeug-museum-suhl.de/",
+      "fee": "yes",
+      "opening_hours": "Mo-Su 10:00-18:00",
+      "tourism": "museum",
+      "wheelchair": "yes",
+      "wikidata": "Q76639324"
+    }
+  },
+  {
+    "name": "Hessisches Puppenmuseum",
+    "lat": 50.1487477,
+    "lon": 8.8827145,
+    "category": "museum",
+    "distance_m": 71937,
+    "osm_type": "node",
+    "osm_id": 366294723,
+    "tags": {
+      "addr:city": "Hanau",
+      "addr:country": "DE",
+      "addr:housenumber": "4",
+      "addr:postcode": "63454",
+      "addr:street": "Parkpromenade",
+      "check_date": "2025-10-12",
+      "email": "info@HPuSM.de",
+      "fee": "yes",
+      "level": "1",
+      "museum": "children",
+      "opening_hours": "Tu-Sa 14:00-17:00; PH,Su 10:00-17:00",
+      "operator": "Hessisches Puppen- und Spielzeugmuseum Hanau-Wilhelmsbad e.V.",
+      "phone": "+49 6181 86212",
+      "start_date": "1983",
+      "toilets:wheelchair": "no",
+      "tourism": "museum",
+      "website": "https://www.hpusm.de/",
+      "wheelchair": "limited",
+      "wikidata": "Q17322262",
+      "wikipedia": "de:Hessisches Puppenmuseum"
+    }
+  },
+  {
+    "name": "Jägersburg",
+    "lat": 51.0805713,
+    "lon": 9.0729508,
+    "category": "ruins",
+    "distance_m": 72509,
+    "osm_type": "node",
+    "osm_id": 602217925,
+    "tags": {
+      "historic": "ruins",
+      "wikidata": "Q1267390"
+    }
+  },
+  {
+    "name": "Bergwildpark Meißner",
+    "lat": 51.1914757,
+    "lon": 9.8868327,
+    "category": "zoo",
+    "distance_m": 72684,
+    "osm_type": "way",
+    "osm_id": 32980223,
+    "tags": {
+      "addr:city": "Meißner",
+      "addr:housenumber": "1",
+      "addr:postcode": "37290",
+      "addr:street": "Wildpark",
+      "addr:suburb": "Germerode",
+      "alt_name": "Bergwildpark Germerode",
+      "check_date:opening_hours": "2025-07-31",
+      "contact:phone": "+49 5657 7591",
+      "contact:website": "http://tierpark.naturpark-mkw.de",
+      "opening_hours": "Jan-Mar: Sa-Su,PH 10:00-17:00; Apr-Oct: 10:00-18:00; Nov-Dec: Sa-Su,PH 10:00-17:00",
+      "tourism": "zoo",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Haibacher Wildpark",
+    "lat": 49.9732653,
+    "lon": 9.1956023,
+    "category": "zoo",
+    "distance_m": 72806,
+    "osm_type": "way",
+    "osm_id": 24820826,
+    "tags": {
+      "fee": "no",
+      "tourism": "zoo",
+      "wheelchair": "limited",
+      "zoo": "enclosure"
+    }
+  },
+  {
+    "name": "Ketzelburg",
+    "lat": 49.969436,
+    "lon": 9.2026665,
+    "category": "ruins",
+    "distance_m": 72950,
+    "osm_type": "node",
+    "osm_id": 599536829,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "inscription": "Abgegangene Höhenburganlage aus dem 12. Jahrhundert",
+      "ruins": "castle",
+      "wikidata": "Q19971710"
+    }
+  },
+  {
+    "name": "Öffentliche Hundewiese",
+    "lat": 50.3736812,
+    "lon": 8.678698,
+    "category": "park",
+    "distance_m": 73324,
+    "osm_type": "node",
+    "osm_id": 11974931169,
+    "tags": {
+      "dog": "unleashed",
+      "leisure": "park",
+      "operator": "Gemeinde Ober-Mörlen",
+      "operator:type": "public"
+    }
+  },
+  {
+    "name": "Ehemaliges Büchelberghaus",
+    "lat": 49.9709482,
+    "lon": 9.1859391,
+    "category": "ruins",
+    "distance_m": 73358,
+    "osm_type": "node",
+    "osm_id": 257377090,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Burg Dorfelden",
+    "lat": 50.1969243,
+    "lon": 8.802429,
+    "category": "castle",
+    "distance_m": 73443,
+    "osm_type": "node",
+    "osm_id": 251157647,
+    "tags": {
+      "alt_name": "Burgruine Niederdorfelden",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "start_date": "1200..1234",
+      "wheelchair": "no",
+      "wikidata": "Q1011479",
+      "wikipedia": "de:Burg Dorfelden"
+    }
+  },
+  {
+    "name": "Burg Rothenfels",
+    "lat": 49.8919213,
+    "lon": 9.5896612,
+    "category": "castle",
+    "distance_m": 73596,
+    "osm_type": "node",
+    "osm_id": 197361315,
+    "tags": {
+      "addr:city": "Rothenfels",
+      "addr:housenumber": "71",
+      "addr:postcode": "97851",
+      "addr:street": "Bergrothenfelser Straße",
+      "addr:suburb": "Bergrothenfels",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "toilets:wheelchair": "no",
+      "wheelchair": "limited",
+      "wikidata": "Q1013744",
+      "wikipedia": "de:Burg Rothenfels (Rothenfels)"
+    }
+  },
+  {
+    "name": "Planetenweg Hainburg - Sonne",
+    "lat": 50.0780913,
+    "lon": 8.951375,
+    "category": "park",
+    "distance_m": 73617,
+    "osm_type": "node",
+    "osm_id": 10962408449,
+    "tags": {
+      "access": "yes",
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Tierpark Suhl",
+    "lat": 50.6114367,
+    "lon": 10.7178572,
+    "category": "zoo",
+    "distance_m": 73848,
+    "osm_type": "node",
+    "osm_id": 12465513717,
+    "tags": {
+      "check_date": "2024-12-31",
+      "internet_access": "no",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "tourism": "zoo",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Tierpark Suhl",
+    "lat": 50.6113112,
+    "lon": 10.7210737,
+    "category": "zoo",
+    "distance_m": 74073,
+    "osm_type": "way",
+    "osm_id": 61904750,
+    "tags": {
+      "contact:city": "Suhl",
+      "contact:country": "DE",
+      "contact:housenumber": "58",
+      "contact:postcode": "98527",
+      "contact:street": "Carl-Fiedler-Straße",
+      "opening_hours": "Apr-Sep: Mo-Su,PH 09:00-18:00; Oct-Mar: Mo-Su,PH 10:00-16:30",
+      "phone": "+49 3681 760441",
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "website": "https://www.tierpark-suhl.eu/",
+      "wheelchair": "limited",
+      "wheelchair:description": "Ist sehr steil, viel Schotter. Man darf mit dem Auto bis zum Tor vor fahren und das Auto auf dem Gelände parken.",
+      "wikidata": "Q19310052",
+      "wikipedia": "de:Tierpark Suhl"
+    }
+  },
+  {
+    "name": "Heimatmuseum Lützellinden",
+    "lat": 50.5374784,
+    "lon": 8.6233813,
+    "category": "museum",
+    "distance_m": 74411,
+    "osm_type": "node",
+    "osm_id": 206152115,
+    "tags": {
+      "addr:city": "Gießen",
+      "addr:country": "DE",
+      "addr:housenumber": "17",
+      "addr:postcode": "35398",
+      "addr:street": "Rheinfelser Straße",
+      "addr:suburb": "Lützellinden",
+      "tourism": "museum",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "name": "Saint Germain Terrasse",
+    "lat": 49.9779875,
+    "lon": 9.1349737,
+    "category": "park",
+    "distance_m": 74474,
+    "osm_type": "node",
+    "osm_id": 663411132,
+    "tags": {
+      "leisure": "park",
+      "wikidata": "Q20851086"
+    }
+  },
+  {
+    "name": "Forstmuseum",
+    "lat": 50.0848449,
+    "lon": 8.9110376,
+    "category": "museum",
+    "distance_m": 75124,
+    "osm_type": "node",
+    "osm_id": 257317514,
+    "tags": {
+      "fee": "no",
+      "tourism": "museum",
+      "website": "http://www.erlebnis-wildpark.de/attraktionen/hessisches-forstmuseum.html",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Burg Vetzberg",
+    "lat": 50.6205457,
+    "lon": 8.6169279,
+    "category": "castle",
+    "distance_m": 75178,
+    "osm_type": "node",
+    "osm_id": 33533898,
+    "tags": {
+      "addr:city": "Biebertal",
+      "addr:country": "DE",
+      "addr:postcode": "35444",
+      "addr:suburb": "Vetzberg",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "note": "Webadresse verwendet kein HTTPS-Protokoll",
+      "ruins": "yes",
+      "website": "http://www.vetzbergverein.de/",
+      "website:check_date": "2022-03-11",
+      "wheelchair": "no",
+      "wikidata": "Q1014377",
+      "wikipedia": "de:Burg Vetzberg"
+    }
+  },
+  {
+    "name": "Zinnfigurenkabinett",
+    "lat": 51.1851753,
+    "lon": 10.057034,
+    "category": "museum",
+    "distance_m": 75362,
+    "osm_type": "node",
+    "osm_id": 339641996,
+    "tags": {
+      "addr:postcode": "37269",
+      "check_date": "2026-03-04",
+      "check_date:opening_hours": "2026-03-04",
+      "fee": "yes",
+      "opening_hours": "We,Sa,Su 14:00-17:00",
+      "tourism": "museum",
+      "website": "https://eschweger-zinnfigurenkabinett.de",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "name": "Wildpark Alte Fasanerie Hanau",
+    "lat": 50.081305,
+    "lon": 8.9080512,
+    "category": "zoo",
+    "distance_m": 75551,
+    "osm_type": "way",
+    "osm_id": 280734768,
+    "tags": {
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "website": "https://www.hessen-forst.de/freizeit/wildpark-alte-fasanerie-hanau",
+      "wheelchair": "yes",
+      "wikidata": "Q2570781",
+      "wikimedia_commons": "Category:Wildpark Alte Fasanerie",
+      "wikipedia": "de:Wildpark Alte Fasanerie",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Heimatstube",
+    "lat": 50.6334489,
+    "lon": 10.738713,
+    "category": "museum",
+    "distance_m": 75553,
+    "osm_type": "node",
+    "osm_id": 277028358,
+    "tags": {
+      "fee": "no",
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Platz der Städtepartnerschaft",
+    "lat": 50.2952743,
+    "lon": 8.6836131,
+    "category": "park",
+    "distance_m": 75870,
+    "osm_type": "node",
+    "osm_id": 5598539583,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Exotarium",
+    "lat": 50.7070702,
+    "lon": 10.7244053,
+    "category": "zoo",
+    "distance_m": 75931,
+    "osm_type": "node",
+    "osm_id": 3623109898,
+    "tags": {
+      "addr:city": "Oberhof",
+      "addr:country": "DE",
+      "addr:housenumber": "1",
+      "addr:postcode": "98559",
+      "addr:street": "Crawinkler Straße",
+      "contact:phone": "+49 36842 214 04",
+      "contact:website": "https://exotarium-oberhof.de/",
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "wheelchair": "yes",
+      "wikidata": "Q1384171",
+      "wikipedia": "de:Exotarium Oberhof"
+    }
+  },
+  {
+    "name": "Altenburg",
+    "lat": 50.1562344,
+    "lon": 10.5546939,
+    "category": "ruins",
+    "distance_m": 76261,
+    "osm_type": "node",
+    "osm_id": 478499845,
+    "tags": {
+      "description": "Historisierender künstlicher Ruinenbau. Hier stand nie eine Burg",
+      "historic": "ruins",
+      "image": "https://commons.wikimedia.org/wiki/File:Landschaftsgarten_Bettenburg,_Ruine_Altenburg_Hofheim_in_Unterfranken_20210307_012.jpg",
+      "ref:BLfD": "D-6-74-149-33",
+      "ruins": "castle",
+      "wikidata": "Q98482738",
+      "wikimedia_commons": "Category:Ruine Altenburg im Landschaftspark Bettenburg"
+    }
+  },
+  {
+    "name": "Wildgehege",
+    "lat": 50.4369437,
+    "lon": 10.7402185,
+    "category": "zoo",
+    "distance_m": 76334,
+    "osm_type": "node",
+    "osm_id": 2161487765,
+    "tags": {
+      "tourism": "zoo",
+      "zoo": "enclosure"
+    }
+  },
+  {
+    "name": "Schloss Mespelbrunn",
+    "lat": 49.905385,
+    "lon": 9.3073639,
+    "category": "castle",
+    "distance_m": 76482,
+    "osm_type": "node",
+    "osm_id": 539329451,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q573708",
+      "wikimedia_commons": "Category:Schloss Mespelbrunn",
+      "wikipedia": "de:Schloss Mespelbrunn"
+    }
+  },
+  {
+    "name": "Streuobstwiese VVL",
+    "lat": 50.1829502,
+    "lon": 8.7542267,
+    "category": "park",
+    "distance_m": 77171,
+    "osm_type": "node",
+    "osm_id": 13746427335,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Streuobstfläche VVL",
+    "lat": 50.1730336,
+    "lon": 8.7608043,
+    "category": "park",
+    "distance_m": 77376,
+    "osm_type": "node",
+    "osm_id": 12196691485,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Gehege Kleintierzüchterverein Grettstadt",
+    "lat": 49.979609,
+    "lon": 10.3061729,
+    "category": "zoo",
+    "distance_m": 77770,
+    "osm_type": "node",
+    "osm_id": 896015936,
+    "tags": {
+      "opening_hours": "24/7",
+      "tourism": "zoo"
+    }
+  },
+  {
+    "name": "Bilstein im Höllental",
+    "lat": 51.227508,
+    "lon": 9.9645254,
+    "category": "ruins",
+    "distance_m": 77845,
+    "osm_type": "node",
+    "osm_id": 415980775,
+    "tags": {
+      "alt_name": "Burg Bilstein",
+      "historic": "ruins",
+      "wikidata": "Q1011017",
+      "wikipedia": "de:Burg Bilstein (Eschwege)"
+    }
+  },
+  {
+    "name": "Ravensburg",
+    "lat": 49.8515449,
+    "lon": 9.8651306,
+    "category": "castle",
+    "distance_m": 78981,
+    "osm_type": "node",
+    "osm_id": 262635453,
+    "tags": {
+      "access": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval_1170",
+      "ruins": "yes",
+      "wikidata": "Q2175397",
+      "wikipedia": "de:Ruine Ravensburg (Thüngersheim)"
+    }
+  },
+  {
+    "name": "Heimatmuseum",
+    "lat": 50.6727021,
+    "lon": 8.5730148,
+    "category": "museum",
+    "distance_m": 79001,
+    "osm_type": "node",
+    "osm_id": 321834372,
+    "tags": {
+      "addr:city": "Biebertal",
+      "addr:country": "DE",
+      "addr:housenumber": "26",
+      "addr:postcode": "35444",
+      "addr:street": "Kirchstraße",
+      "addr:suburb": "Frankenbach",
+      "tourism": "museum",
+      "wheelchair": "no",
+      "wheelchair:description": "Viele Treppenstufen, enge Toiletten"
+    }
+  },
+  {
+    "name": "Pedalwelt",
+    "lat": 49.8824038,
+    "lon": 9.295781,
+    "category": "museum",
+    "distance_m": 79167,
+    "osm_type": "node",
+    "osm_id": 317748728,
+    "tags": {
+      "addr:city": "Heimbuchenthal",
+      "addr:country": "DE",
+      "addr:housenumber": "3",
+      "addr:postcode": "63872",
+      "addr:street": "Am alten Bahnhof",
+      "contact:email": "kontakt@pedalwelt.de",
+      "description": "Museum für ungewöhnliche Fahrräder",
+      "email": "kontakt@pedalwelt.de",
+      "opening_hours": "Apr-Oct: Sa-Su,PH 14:00-17:00; Nov-Mar off",
+      "opening_hours:url": "https://www.pedalwelt.de/de-de/Ihr-Besuch",
+      "tourism": "museum",
+      "website": "https://www.pedalwelt.de/de-de/"
+    }
+  },
+  {
+    "name": "Burg im Hain",
+    "lat": 50.0681505,
+    "lon": 8.8538423,
+    "category": "ruins",
+    "distance_m": 79363,
+    "osm_type": "node",
+    "osm_id": 603749543,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "opening_hours": "24/7",
+      "ruins": "castle",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Museum für Militär und Zeitgeschichte",
+    "lat": 49.9132071,
+    "lon": 10.1915199,
+    "category": "museum",
+    "distance_m": 79877,
+    "osm_type": "node",
+    "osm_id": 274181667,
+    "tags": {
+      "check_date": "2024-08-14",
+      "fee": "yes",
+      "opening_hours": "Feb 15-Oct 31 Tu-Su 10:00-18:00; PH 10:00-18:00",
+      "phone": "+49 9381 9255",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "https://museum-stammheim.de/",
+      "wheelchair": "yes",
+      "wikidata": "Q14378634"
+    }
+  },
+  {
+    "name": "Klosterkräutergarten",
+    "lat": 50.0196322,
+    "lon": 10.4490249,
+    "category": "garden",
+    "distance_m": 80696,
+    "osm_type": "node",
+    "osm_id": 325204958,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Wiese Lohrberg angegliedert",
+    "lat": 50.1494385,
+    "lon": 8.7291432,
+    "category": "park",
+    "distance_m": 80707,
+    "osm_type": "node",
+    "osm_id": 8266264489,
+    "tags": {
+      "leisure": "park",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "name": "Heimatmuseum Garbenheim",
+    "lat": 50.566161,
+    "lon": 8.5296996,
+    "category": "museum",
+    "distance_m": 81006,
+    "osm_type": "node",
+    "osm_id": 280284580,
+    "tags": {
+      "tourism": "museum",
+      "wikidata": "Q76634285",
+      "wikimedia_commons": "File:Heimatmuseum Garbenheim.jpg"
+    }
+  },
+  {
+    "name": "Wildpark Schollbrunn",
+    "lat": 49.8343844,
+    "lon": 9.4532026,
+    "category": "zoo",
+    "distance_m": 81301,
+    "osm_type": "way",
+    "osm_id": 93758184,
+    "tags": {
+      "attraction": "animal",
+      "fee": "1 € recommended",
+      "opening_hours": "24/7",
+      "tourism": "zoo",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Baunsbergspielplatz",
+    "lat": 51.2684326,
+    "lon": 9.4220489,
+    "category": "playground",
+    "distance_m": 81690,
+    "osm_type": "node",
+    "osm_id": 276744200,
+    "tags": {
+      "leisure": "playground"
+    }
+  },
+  {
+    "name": "Baunsbergspielplatz",
+    "lat": 51.2686737,
+    "lon": 9.4200816,
+    "category": "playground",
+    "distance_m": 81747,
+    "osm_type": "node",
+    "osm_id": 276744199,
+    "tags": {
+      "leisure": "playground"
+    }
+  },
+  {
+    "name": "Burg Blankenstein",
+    "lat": 50.7713622,
+    "lon": 8.5687783,
+    "category": "castle",
+    "distance_m": 81799,
+    "osm_type": "node",
+    "osm_id": 661332764,
+    "tags": {
+      "access": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "ruins": "yes",
+      "wikidata": "Q1011069",
+      "wikipedia": "de:Burg Blankenstein (Gladenbach)"
+    }
+  },
+  {
+    "name": "Licht- und Luftbad Riederwald",
+    "lat": 50.1245251,
+    "lon": 8.7357046,
+    "category": "park",
+    "distance_m": 81909,
+    "osm_type": "node",
+    "osm_id": 3639247427,
+    "tags": {
+      "email": "info@liluba-riederwald.de",
+      "leisure": "park",
+      "operator": "LiLuBa e.V. Verein zur Förderung der Kultur und des Erhaltes des Licht- und Luftbades Riederwald e.V.",
+      "operator:type": "ngo",
+      "short_name": "LiLuBa",
+      "website": "https://www.liluba-riederwald.de/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Schäfergarten",
+    "lat": 50.0975106,
+    "lon": 8.7611213,
+    "category": "garden",
+    "distance_m": 82268,
+    "osm_type": "node",
+    "osm_id": 8334981407,
+    "tags": {
+      "access": "yes",
+      "fee": "no",
+      "garden:type": "community",
+      "leisure": "garden",
+      "operator": "GBO",
+      "operator:type": "public"
+    }
+  },
+  {
+    "name": "Bachgau Museum",
+    "lat": 49.9179046,
+    "lon": 9.0782966,
+    "category": "museum",
+    "distance_m": 82289,
+    "osm_type": "node",
+    "osm_id": 267698813,
+    "tags": {
+      "check_date": "2023-05-13",
+      "fee": "yes",
+      "opening_hours": "Su 14:00-17:00",
+      "tourism": "museum",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Waldzoo Offenbach",
+    "lat": 50.0799928,
+    "lon": 8.7788987,
+    "category": "zoo",
+    "distance_m": 82508,
+    "osm_type": "way",
+    "osm_id": 61328411,
+    "tags": {
+      "addr:city": "Offenbach am Main",
+      "addr:housenumber": "275",
+      "addr:postcode": "63071",
+      "addr:street": "Waldstraße",
+      "charge": "3 EUR",
+      "contact:email": "kontakt@waldzoo-offenbach.de",
+      "contact:facebook": "WaldzooOffenbach",
+      "contact:instagram": "waldzoo_offenbach",
+      "fee": "yes",
+      "opening_hours": "We-Su 10:00-18:00",
+      "payment:cash": "only",
+      "phone": "+49 69 852520",
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "website": "https://www.waldzoo-offenbach.de/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Neuen Burg",
+    "lat": 49.8105639,
+    "lon": 9.5866262,
+    "category": "ruins",
+    "distance_m": 82631,
+    "osm_type": "node",
+    "osm_id": 539343366,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Rosengarten",
+    "lat": 51.2709794,
+    "lon": 9.9789755,
+    "category": "garden",
+    "distance_m": 82774,
+    "osm_type": "node",
+    "osm_id": 5964891148,
+    "tags": {
+      "garden:style": "rosarium",
+      "leisure": "garden",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "name": "Erdmännchenspielplatz",
+    "lat": 50.1407048,
+    "lon": 8.7021101,
+    "category": "park",
+    "distance_m": 82848,
+    "osm_type": "node",
+    "osm_id": 9970736849,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:postcode": "60389",
+      "addr:street": "Valentin-Senger-Straße",
+      "dog": "no",
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Streichelzoo",
+    "lat": 50.2836365,
+    "lon": 8.5826436,
+    "category": "zoo",
+    "distance_m": 83007,
+    "osm_type": "node",
+    "osm_id": 2402175700,
+    "tags": {
+      "loc_ref": "13",
+      "tourism": "zoo",
+      "wheelchair": "yes",
+      "zoo": "petting_zoo"
+    }
+  },
+  {
+    "name": "Gickelsburg",
+    "lat": 50.2684737,
+    "lon": 8.5890989,
+    "category": "castle",
+    "distance_m": 83215,
+    "osm_type": "node",
+    "osm_id": 263771426,
+    "tags": {
+      "access": "yes",
+      "castle_type": "hillfort",
+      "description": "Ringwallsiedlung aus der Hallstattzeit, ca. 500 v. Chr.",
+      "ele": "471",
+      "historic": "castle",
+      "historic:civilization": "celtic",
+      "natural": "peak",
+      "ruins": "yes",
+      "wikidata": "Q1523068",
+      "wikimedia_commons": "Category:Gickelsburg",
+      "wikipedia": "de:Gickelsburg"
+    }
+  },
+  {
+    "name": "Gemüseheldinnen, Familiengarten",
+    "lat": 50.1343027,
+    "lon": 8.701583,
+    "category": "garden",
+    "distance_m": 83277,
+    "osm_type": "node",
+    "osm_id": 9498839647,
+    "tags": {
+      "garden:type": "community",
+      "leisure": "garden",
+      "operator": "Gemüseheldinnen",
+      "operator:type": "community"
+    }
+  },
+  {
+    "name": "Gemüseheldinnen, Market Garden",
+    "lat": 50.1337923,
+    "lon": 8.7016665,
+    "category": "garden",
+    "distance_m": 83304,
+    "osm_type": "node",
+    "osm_id": 9498772362,
+    "tags": {
+      "garden:type": "community",
+      "leisure": "garden",
+      "operator": "Gemüseheldinnen"
+    }
+  },
+  {
+    "name": "Gemüseheldinnen, Ernährungsratgarten",
+    "lat": 50.1335124,
+    "lon": 8.7016811,
+    "category": "garden",
+    "distance_m": 83321,
+    "osm_type": "node",
+    "osm_id": 9498778334,
+    "tags": {
+      "garden:type": "community",
+      "leisure": "garden",
+      "operator": "Gemüseheldinnen",
+      "operator:type": "private"
+    }
+  },
+  {
+    "name": "Ziegelrot",
+    "lat": 50.270137,
+    "lon": 8.5824802,
+    "category": "ruins",
+    "distance_m": 83578,
+    "osm_type": "node",
+    "osm_id": 748300077,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Thonet Museum",
+    "lat": 51.0514449,
+    "lon": 8.7872736,
+    "category": "museum",
+    "distance_m": 83626,
+    "osm_type": "node",
+    "osm_id": 300501444,
+    "tags": {
+      "tourism": "museum",
+      "website": "https://www.thonet.de/de/unternehmen/museum",
+      "wikidata": "Q2428768",
+      "wikipedia": "de:Thonet-Museum"
+    }
+  },
+  {
+    "name": "Vogelvolière",
+    "lat": 51.2955186,
+    "lon": 9.4864463,
+    "category": "zoo",
+    "distance_m": 83797,
+    "osm_type": "node",
+    "osm_id": 8962807421,
+    "tags": {
+      "description": "Wellensittiche, Kanarienvögel",
+      "tourism": "zoo",
+      "zoo": "aviary"
+    }
+  },
+  {
+    "name": "Düne",
+    "lat": 50.050828,
+    "lon": 8.7910778,
+    "category": "park",
+    "distance_m": 83971,
+    "osm_type": "node",
+    "osm_id": 7852711070,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Burg Hessenstein",
+    "lat": 51.118802,
+    "lon": 8.8851171,
+    "category": "castle",
+    "distance_m": 84059,
+    "osm_type": "node",
+    "osm_id": 348100569,
+    "tags": {
+      "addr:city": "Vöhl",
+      "addr:country": "DE",
+      "addr:housenumber": "1",
+      "addr:postcode": "34516",
+      "addr:street": "Burg Hessenstein",
+      "addr:suburb": "Ederbringhausen",
+      "castle_type": "defensive",
+      "heritage": "yes",
+      "historic": "castle",
+      "wikidata": "Q869982",
+      "wikipedia": "de:Burg Hessenstein"
+    }
+  },
+  {
+    "name": "Cozy Bank",
+    "lat": 50.1775831,
+    "lon": 8.642364,
+    "category": "park",
+    "distance_m": 84296,
+    "osm_type": "node",
+    "osm_id": 5817151681,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Wildpark Frankenberg",
+    "lat": 51.0678584,
+    "lon": 8.797178,
+    "category": "zoo",
+    "distance_m": 84331,
+    "osm_type": "way",
+    "osm_id": 22911132,
+    "tags": {
+      "barrier": "fence",
+      "fee": "no",
+      "leisure": "park",
+      "opening_hours": "24/7",
+      "toilets": "no",
+      "tourism": "zoo",
+      "website": "https://www.frankenberg.de/wildpark.html",
+      "wheelchair": "limited",
+      "wheelchair:description": "Teilweise steil und holperig",
+      "wikimedia_commons": "Category:Wildpark Frankenberg",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Zoo Frankfurt",
+    "lat": 50.1156651,
+    "lon": 8.7028638,
+    "category": "zoo",
+    "distance_m": 84386,
+    "osm_type": "way",
+    "osm_id": 24856100,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:country": "DE",
+      "addr:housenumber": "1",
+      "addr:postcode": "60316",
+      "addr:street": "Bernhard-Grzimek-Allee",
+      "barrier": "wall",
+      "fee": "yes",
+      "name:fr": "Jardin Zoologique de Francfort",
+      "name:nl": "Dierentuin",
+      "old_name": "Zoologischer Garten Frankfurt",
+      "opening_hours": "Apr-Oct Mo-Su 09:00-19:00; Nov-Mar Mo-Su 09:00-17:00",
+      "phone": "+49 69 21233735",
+      "tourism": "zoo",
+      "website": "https://www.zoo-frankfurt.de/",
+      "wheelchair": "limited",
+      "wikidata": "Q220036",
+      "wikipedia": "de:Zoo Frankfurt"
+    }
+  },
+  {
+    "name": "Rosengarten",
+    "lat": 50.9442128,
+    "lon": 10.7053621,
+    "category": "garden",
+    "distance_m": 84557,
+    "osm_type": "node",
+    "osm_id": 2717025267,
+    "tags": {
+      "leisure": "garden",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "name": "Historisches Schlossmuseum",
+    "lat": 50.9461291,
+    "lon": 10.7038113,
+    "category": "museum",
+    "distance_m": 84572,
+    "osm_type": "node",
+    "osm_id": 271199002,
+    "tags": {
+      "fee": "yes",
+      "tourism": "museum",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Lucas-Cranach-Haus",
+    "lat": 50.9478662,
+    "lon": 10.7027573,
+    "category": "museum",
+    "distance_m": 84608,
+    "osm_type": "node",
+    "osm_id": 269503304,
+    "tags": {
+      "opening_hours": "May-Oct We[1] 11:00-13:00",
+      "tourism": "museum",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Deutsches Thermometermuseum",
+    "lat": 50.7175486,
+    "lon": 10.8471919,
+    "category": "museum",
+    "distance_m": 84624,
+    "osm_type": "node",
+    "osm_id": 278005959,
+    "tags": {
+      "addr:city": "Geratal",
+      "addr:country": "DE",
+      "addr:housenumber": "9",
+      "addr:postcode": "99331",
+      "addr:street": "Dorfplan",
+      "addr:suburb": "Geraberg",
+      "contact:email": "mail@thermometermuseum.de",
+      "contact:fax": "+49 3677 206 899",
+      "contact:phone": "+49 3677 205 681",
+      "contact:website": "http://www.thermometermuseum.de",
+      "opening_hours": "Tu-Sa 10:00-16:00",
+      "tourism": "museum",
+      "wheelchair": "no",
+      "wikidata": "Q1206064"
+    }
+  },
+  {
+    "name": "Kasematten",
+    "lat": 50.9466383,
+    "lon": 10.7057135,
+    "category": "ruins",
+    "distance_m": 84716,
+    "osm_type": "node",
+    "osm_id": 270965788,
+    "tags": {
+      "historic": "ruins",
+      "tourism": "attraction",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "name": "ChamissoGarten",
+    "lat": 50.1485246,
+    "lon": 8.6603865,
+    "category": "garden",
+    "distance_m": 84866,
+    "osm_type": "node",
+    "osm_id": 318721440,
+    "tags": {
+      "access": "permit",
+      "addr:city": "Frankfurt am Main",
+      "addr:country": "DE",
+      "addr:housenumber": "38",
+      "addr:postcode": "60431",
+      "addr:street": "Chamissostraße",
+      "fee": "no",
+      "garden:type": "community",
+      "leisure": "garden",
+      "website": "https://www.chamissogarten.de/"
+    }
+  },
+  {
+    "name": "Tierpark Gotha",
+    "lat": 50.9344856,
+    "lon": 10.7199409,
+    "category": "zoo",
+    "distance_m": 84896,
+    "osm_type": "way",
+    "osm_id": 137331454,
+    "tags": {
+      "addr:city": "Gotha",
+      "addr:housenumber": "2",
+      "addr:postcode": "99867",
+      "addr:street": "Töpfleber Weg",
+      "barrier": "fence",
+      "landuse": "forest",
+      "opening_hours": "Apr-Oct PH,Mo-Su 09:00-18:00; Nov-Mar PH,Mo-Su 09:00-16:00",
+      "phone": "+49 3621 707731",
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "website": "https://www.kultourstadt.de/tierpark-gotha/",
+      "wheelchair": "limited",
+      "wikidata": "Q2432284",
+      "wikipedia": "de:Tierpark Gotha"
+    }
+  },
+  {
+    "name": "Ruine Keseburg",
+    "lat": 51.1280404,
+    "lon": 8.8833383,
+    "category": "ruins",
+    "distance_m": 84911,
+    "osm_type": "node",
+    "osm_id": 317288561,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "ruins": "yes",
+      "wikidata": "Q1739749",
+      "wikipedia": "de:Keseburg"
+    }
+  },
+  {
+    "name": "Burgruine Schauenburg",
+    "lat": 51.284224,
+    "lon": 9.3336864,
+    "category": "castle",
+    "distance_m": 84943,
+    "osm_type": "node",
+    "osm_id": 288306693,
+    "tags": {
+      "access": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "ruins": "yes",
+      "wikidata": "Q2231904",
+      "wikipedia": "de:Schauenburg (Schauenburg)"
+    }
+  },
+  {
+    "name": "Park der PTH St. Georgen",
+    "lat": 50.097982,
+    "lon": 8.7113455,
+    "category": "park",
+    "distance_m": 85055,
+    "osm_type": "node",
+    "osm_id": 9293721434,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Goldackersche Schloss",
+    "lat": 51.1080743,
+    "lon": 10.5080829,
+    "category": "castle",
+    "distance_m": 85111,
+    "osm_type": "node",
+    "osm_id": 611649160,
+    "tags": {
+      "addr:city": "Unstrut-Hainich",
+      "addr:country": "DE",
+      "addr:housenumber": "11",
+      "addr:postcode": "99991",
+      "addr:street": "Am Schloß",
+      "addr:suburb": "Weberstedt",
+      "castle_type": "stately",
+      "castle_type:de": "schloss",
+      "contact:email": "info@hotel-goldacker.de",
+      "contact:fax": "+49 36022 999401",
+      "contact:phone": "+49 36022 999404",
+      "contact:website": "http://www.hotel-goldacker.de/",
+      "disused:amenity": "restaurant",
+      "disused:tourism": "hotel",
+      "historic": "castle",
+      "opening_hours": "Tu-Su 11:30+",
+      "operator": "Monika Hinsching",
+      "wikidata": "Q136032400"
+    }
+  },
+  {
+    "name": "Erdhütte",
+    "lat": 51.309439,
+    "lon": 9.8497356,
+    "category": "ruins",
+    "distance_m": 85155,
+    "osm_type": "node",
+    "osm_id": 496797936,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Hünselburg",
+    "lat": 51.1808445,
+    "lon": 8.9689371,
+    "category": "ruins",
+    "distance_m": 85798,
+    "osm_type": "node",
+    "osm_id": 590480972,
+    "tags": {
+      "historic": "ruins",
+      "opening_hours": "24/7",
+      "wikidata": "Q1276268",
+      "wikipedia": "de:Hünselburg"
+    }
+  },
+  {
+    "name": "Gemeinschaftsgarten an der Umweltstation",
+    "lat": 49.7953465,
+    "lon": 9.9195798,
+    "category": "garden",
+    "distance_m": 85844,
+    "osm_type": "node",
+    "osm_id": 8617107563,
+    "tags": {
+      "addr:city": "Würzburg",
+      "addr:housenumber": "6",
+      "addr:postcode": "97082",
+      "addr:street": "Nigglweg",
+      "changing_table": "no",
+      "check_date": "2024-06-23",
+      "club": "gardening",
+      "garden:type": "community",
+      "leisure": "garden",
+      "operator": "Stadtgärtner - Urban Gardening Würzburg e.V.",
+      "website": "https://stadtgaertner-wuerzburg.de/",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "name": "Historische Jagdanlage auf dem Kickelhahn",
+    "lat": 50.6669552,
+    "lon": 10.8805079,
+    "category": "ruins",
+    "distance_m": 85945,
+    "osm_type": "node",
+    "osm_id": 277974540,
+    "tags": {
+      "historic": "ruins",
+      "image": "File:Ilmenau_Kickelhahn_Alte_Jagdanlage.JPG"
+    }
+  },
+  {
+    "name": "Festplatz",
+    "lat": 49.8733975,
+    "lon": 10.2564866,
+    "category": "park",
+    "distance_m": 85963,
+    "osm_type": "node",
+    "osm_id": 11131247288,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Koreanischer Garten",
+    "lat": 50.1267761,
+    "lon": 8.6636138,
+    "category": "park",
+    "distance_m": 85990,
+    "osm_type": "node",
+    "osm_id": 267237087,
+    "tags": {
+      "leisure": "park",
+      "website": "https://frankfurt.de/themen/umwelt-und-gruen/orte/gaerten/koreanischer-garten"
+    }
+  },
+  {
+    "name": "Rosengarten",
+    "lat": 49.79275,
+    "lon": 9.9177951,
+    "category": "garden",
+    "distance_m": 86102,
+    "osm_type": "node",
+    "osm_id": 5395360380,
+    "tags": {
+      "leisure": "garden",
+      "website": "https://wuerzburgwiki.de/wiki/Rosengarten"
+    }
+  },
+  {
+    "name": "Japanischer Garten",
+    "lat": 49.7927274,
+    "lon": 9.9184225,
+    "category": "garden",
+    "distance_m": 86113,
+    "osm_type": "node",
+    "osm_id": 669144399,
+    "tags": {
+      "alt_name": "Ohmi-no-niwa-Garten",
+      "leisure": "garden",
+      "website": "https://wuerzburgwiki.de/wiki/Japanischer_Garten#Japanischer_Garten_der_Landesgartenschau_von_1990"
+    }
+  },
+  {
+    "name": "Wicklow-Garten",
+    "lat": 49.7918469,
+    "lon": 9.917235,
+    "category": "garden",
+    "distance_m": 86192,
+    "osm_type": "node",
+    "osm_id": 669144380,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Naturpädagogisches Zentrum Schilasmühle",
+    "lat": 50.1713973,
+    "lon": 8.616472,
+    "category": "park",
+    "distance_m": 86238,
+    "osm_type": "node",
+    "osm_id": 6427641703,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Museum Angewandte Kunst",
+    "lat": 50.1062658,
+    "lon": 8.6809469,
+    "category": "museum",
+    "distance_m": 86265,
+    "osm_type": "node",
+    "osm_id": 144343388,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:housenumber": "17",
+      "addr:postcode": "60594",
+      "addr:street": "Schaumainkai",
+      "alt_name": "Museum für Angewandte Kunst",
+      "contact:website": "http://www.museumangewandtekunst.de/",
+      "fee": "yes",
+      "old_name": "Museum für Kunsthandwerk",
+      "opening_hours": "Tu,Th-Su 10:00-18:00; We 10:00-20:00",
+      "short_name": "MAK",
+      "start_date": "1877",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "wheelchair": "yes",
+      "wikidata": "Q198418",
+      "wikimedia_commons": "Category:Museum für Angewandte Kunst, Frankfurt",
+      "wikipedia": "de:Museum Angewandte Kunst (Frankfurt am Main)"
+    }
+  },
+  {
+    "name": "Burg Neu-Dernbach",
+    "lat": 50.7805332,
+    "lon": 8.5059078,
+    "category": "castle",
+    "distance_m": 86325,
+    "osm_type": "node",
+    "osm_id": 362519090,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q1013229",
+      "wikipedia": "de:Burg Neu-Dernbach"
+    }
+  },
+  {
+    "name": "Weltkulturen Museum",
+    "lat": 50.1057385,
+    "lon": 8.6793625,
+    "category": "museum",
+    "distance_m": 86391,
+    "osm_type": "node",
+    "osm_id": 300928576,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:housenumber": "29-37",
+      "addr:postcode": "60594",
+      "addr:street": "Schaumainkai",
+      "charge": "7.00 EUR",
+      "check_date": "2024-11-19",
+      "email": "weltkulturen.museum@stadt-frankfurt.de",
+      "fax": "+49 69 21230704",
+      "fee": "yes",
+      "fee:conditional": "no@(age<18); (Freundeskreismitglieder); (ICOM-Mitglieder); (studierende der Frankfurter Hochschulen)(Sa[-1])",
+      "fee:icom_member": "no",
+      "fixme": "Es gibt einige fälle in denen ein ermäßigter preis zutrifft.",
+      "name:zh": "世界文化博物館",
+      "old_name": "Museum für Völkerkunde",
+      "opening_hours": "We 11:00-20:00; Th-Su 11:00-18:00",
+      "phone": "+49 69 21231510",
+      "source": "museum-website",
+      "start_date": "1904",
+      "tourism": "museum",
+      "website": "https://www.weltkulturenmuseum.de/",
+      "wheelchair": "no",
+      "wikidata": "Q1954571",
+      "wikimedia_commons": "Category:Villa of the Museum der Weltkulturen",
+      "wikipedia": "de:Weltkulturen Museum"
+    }
+  },
+  {
+    "name": "Hirschgarten",
+    "lat": 50.2376316,
+    "lon": 8.5612112,
+    "category": "zoo",
+    "distance_m": 86399,
+    "osm_type": "way",
+    "osm_id": 26975186,
+    "tags": {
+      "area": "yes",
+      "barrier": "fence",
+      "email": "info@hirschgarten-badhomburg.de",
+      "source": "extrapolation",
+      "tourism": "zoo",
+      "website": "https://www.hirschgarten-badhomburg.de",
+      "wikidata": "Q1620425",
+      "wikipedia": "de:Hirschgarten (Dornholzhausen)",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Festung Marienberg",
+    "lat": 49.7897963,
+    "lon": 9.9192428,
+    "category": "castle",
+    "distance_m": 86444,
+    "osm_type": "node",
+    "osm_id": 53900352,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name:en": "Marienberg Fortress",
+      "opening_hours": "Mo-Su 09:00-18:00",
+      "tourism": "attraction",
+      "wheelchair": "limited",
+      "wikidata": "Q328352",
+      "wikipedia": "de:Festung Marienberg"
+    }
+  },
+  {
+    "name": "Goethegarten",
+    "lat": 50.1249813,
+    "lon": 8.6567587,
+    "category": "garden",
+    "distance_m": 86507,
+    "osm_type": "node",
+    "osm_id": 1278335042,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Deutsches Filmmuseum",
+    "lat": 50.1050639,
+    "lon": 8.6776864,
+    "category": "museum",
+    "distance_m": 86532,
+    "osm_type": "node",
+    "osm_id": 385171325,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:housenumber": "41",
+      "addr:postcode": "60596",
+      "addr:street": "Schaumainkai",
+      "check_date:opening_hours": "2025-05-31",
+      "fee": "yes",
+      "name:zh": "德國電影博物館",
+      "opening_hours": "Tu-Su 11:00-18:00",
+      "phone": "+49 69 961220220",
+      "start_date": "1984",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "https://deutsches-filminstitut.de/filmmuseum/",
+      "wheelchair": "yes",
+      "wheelchair:description": "Türbreite Toilette 86 cm, evtl nicht behindertengerecht ausgestattet.",
+      "wikidata": "Q1205629",
+      "wikimedia_commons": "Category:Deutsches Filmmuseum",
+      "wikipedia": "de:Deutsches Filmmuseum"
+    }
+  },
+  {
+    "name": "Deutsches Architekturmuseum",
+    "lat": 50.104975,
+    "lon": 8.6773143,
+    "category": "museum",
+    "distance_m": 86560,
+    "osm_type": "node",
+    "osm_id": 385171326,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:housenumber": "43",
+      "addr:postcode": "60596",
+      "addr:street": "Schaumainkai",
+      "email": "info.dam@stadt-frankfurt.de",
+      "fax": "+49 69 21237721",
+      "fee": "yes",
+      "name:zh": "德國建築博物館",
+      "opening_hours": "Tu,Th-Su 11:00-18:00; We 11:00-20:00",
+      "phone": "+49 69 21238844",
+      "ref:isil": "DE-MUS-241810",
+      "short_name": "DAM",
+      "start_date": "1984",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "https://dam-online.de/",
+      "wheelchair": "yes",
+      "wheelchair:description": "Türbreite Toilette 90 cm, evtl nicht behindertengerecht ausgestattet nach DIN-Norm.",
+      "wikidata": "Q885179",
+      "wikimedia_commons": "Category:Deutsches Architekturmuseum",
+      "wikipedia": "de:Deutsches Architekturmuseum"
+    }
+  },
+  {
+    "name": "Staudengarten",
+    "lat": 50.1246966,
+    "lon": 8.6544652,
+    "category": "garden",
+    "distance_m": 86661,
+    "osm_type": "node",
+    "osm_id": 1278334956,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Heidegarten",
+    "lat": 50.1234774,
+    "lon": 8.654113,
+    "category": "garden",
+    "distance_m": 86757,
+    "osm_type": "node",
+    "osm_id": 1278335023,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Heimatstube Struth",
+    "lat": 51.2236174,
+    "lon": 10.3045629,
+    "category": "museum",
+    "distance_m": 86768,
+    "osm_type": "node",
+    "osm_id": 303443798,
+    "tags": {
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Steingarten",
+    "lat": 50.1231751,
+    "lon": 8.6541406,
+    "category": "garden",
+    "distance_m": 86774,
+    "osm_type": "node",
+    "osm_id": 1278335032,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Rhododendrongarten",
+    "lat": 50.1225468,
+    "lon": 8.6543855,
+    "category": "garden",
+    "distance_m": 86798,
+    "osm_type": "node",
+    "osm_id": 1278334990,
+    "tags": {
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Shalom Europa",
+    "lat": 49.7899865,
+    "lon": 9.9457879,
+    "category": "museum",
+    "distance_m": 86822,
+    "osm_type": "node",
+    "osm_id": 311781505,
+    "tags": {
+      "addr:city": "Würzburg",
+      "addr:country": "DE",
+      "addr:housenumber": "11",
+      "addr:postcode": "97072",
+      "addr:street": "Valentin-Becker-Straße",
+      "contact:email": "museum.shalomeuropa@gmx.de",
+      "contact:phone": "+49 931 4041441",
+      "contact:website": "https://museumshalomeuropa.de/",
+      "fee": "yes",
+      "fee:icom_member": "yes",
+      "opening_hours": "Mo-Th 10:00-16:00; Su,PH 11:00-16:00; SH,Fr,Sa off",
+      "tourism": "museum",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Zoo am Rammelsberg",
+    "lat": 51.3177161,
+    "lon": 9.4366546,
+    "category": "zoo",
+    "distance_m": 86841,
+    "osm_type": "way",
+    "osm_id": 79329093,
+    "tags": {
+      "addr:city": "Kassel",
+      "addr:country": "DE",
+      "addr:housenumber": "6",
+      "addr:postcode": "34131",
+      "addr:street": "Roterkopfweg",
+      "addr:suburb": "Bad Wilhelmshöhe",
+      "check_date": "2026-04-11",
+      "check_date:opening_hours": "2026-04-11",
+      "description": "Eigenes Futter kann/soll mitgebracht werden. Auch Geldspenden sind erwünscht.",
+      "fee": "no",
+      "opening_hours": "Feb: Tu-Fr 14:00-17:00; Sa,Su,PH 10:00-17:00; Mar-Oct: Tu-Fr 14:00-18:00; Sa,Su,PH 10:00-18:00; Nov: Tu-Fr 14:00-16:00; Sa,Su,PH 10:00-16:00",
+      "opening_hours:url": "http://www.zoo-rammelsberg.de/offnungszeiten.html",
+      "operator": "Familie Schwenk",
+      "phone": "+49 561 313 351",
+      "toilets:wheelchair": "no",
+      "tourism": "zoo",
+      "wheelchair": "limited",
+      "wheelchair:description": "Ohne Stufen, aber sehr steil, ohne Hilfsperson nicht zu bewältigen. Teilweise auch sehr enge Gänge.",
+      "wikidata": "Q105825209"
+    }
+  },
+  {
+    "name": "Städel Museum",
+    "lat": 50.1032949,
+    "lon": 8.6738582,
+    "category": "museum",
+    "distance_m": 86869,
+    "osm_type": "node",
+    "osm_id": 144346893,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:housenumber": "63",
+      "addr:postcode": "60596",
+      "addr:street": "Schaumainkai",
+      "alt_name": "Städelsche Kunstinstitut und Städtische Galerie",
+      "check_date:opening_hours": "2025-07-25",
+      "fee": "yes",
+      "name:ko": "슈타델 미술관",
+      "name:zh": "施泰德藝術館",
+      "opening_hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-21:00; Mo off",
+      "phone": "+49 69 6050980",
+      "start_date": "1816",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "https://www.staedelmuseum.de/de",
+      "wheelchair": "yes",
+      "wheelchair:description": "Behindertentoilette vorhanden, Türbreite 85 cm",
+      "wikidata": "Q163804",
+      "wikimedia_commons": "Category:Städel",
+      "wikipedia": "de:Städelsches Kunstinstitut"
+    }
+  },
+  {
+    "name": "Slacklinepark",
+    "lat": 50.1310373,
+    "lon": 8.6439663,
+    "category": "park",
+    "distance_m": 86900,
+    "osm_type": "node",
+    "osm_id": 11676450272,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Liebieghaus Skulpturensammlung",
+    "lat": 50.1016651,
+    "lon": 8.6717478,
+    "category": "museum",
+    "distance_m": 87096,
+    "osm_type": "node",
+    "osm_id": 144349808,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:housenumber": "71",
+      "addr:postcode": "60596",
+      "addr:street": "Schaumainkai",
+      "check_date": "2024-11-19",
+      "fee": "yes",
+      "name:zh": "雕塑博物館",
+      "opening_hours": "Tu,We 12:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00",
+      "toilets:wheelchair": "yes",
+      "tourism": "museum",
+      "website": "https://www.liebieghaus.de/de",
+      "wheelchair": "limited",
+      "wikidata": "Q1823966",
+      "wikimedia_commons": "Category:Liebieghaus",
+      "wikipedia": "de:Liebieghaus Skulpturensammlung"
+    }
+  },
+  {
+    "name": "Gemeinschaftsgarten am Hubland",
+    "lat": 49.789243,
+    "lon": 9.9654604,
+    "category": "garden",
+    "distance_m": 87223,
+    "osm_type": "node",
+    "osm_id": 8617096645,
+    "tags": {
+      "contact:website": "https://stadtgaertner-wuerzburg.de/",
+      "garden:type": "community",
+      "leisure": "garden",
+      "operator": "Stadtgärtner - Urban Gardening Würzburg e.V.",
+      "url": "https://wuerzburgwiki.de/wiki/Stadtg%C3%A4rtner"
+    }
+  },
+  {
+    "name": "Charlys kleine Farm",
+    "lat": 50.6261171,
+    "lon": 8.4460888,
+    "category": "zoo",
+    "distance_m": 87236,
+    "osm_type": "way",
+    "osm_id": 156457024,
+    "tags": {
+      "tourism": "zoo",
+      "zoo": "petting_zoo"
+    }
+  },
+  {
+    "name": "Kinderspielplatz",
+    "lat": 50.1364007,
+    "lon": 8.6278632,
+    "category": "playground",
+    "distance_m": 87546,
+    "osm_type": "node",
+    "osm_id": 282989008,
+    "tags": {
+      "access": "yes",
+      "leisure": "playground"
+    }
+  },
+  {
+    "name": "Maasgrund",
+    "lat": 50.2040668,
+    "lon": 8.5673796,
+    "category": "playground",
+    "distance_m": 87605,
+    "osm_type": "node",
+    "osm_id": 37088604,
+    "tags": {
+      "access": "yes",
+      "leisure": "playground"
+    }
+  },
+  {
+    "name": "Stierstadter Heide",
+    "lat": 50.1977893,
+    "lon": 8.562397,
+    "category": "playground",
+    "distance_m": 88235,
+    "osm_type": "node",
+    "osm_id": 36498829,
+    "tags": {
+      "access": "yes",
+      "created_by": "Potlatch 0.7b",
+      "leisure": "playground"
+    }
+  },
+  {
+    "name": "Waldspielpark Louisa",
+    "lat": 50.0872292,
+    "lon": 8.6680494,
+    "category": "playground",
+    "distance_m": 88250,
+    "osm_type": "node",
+    "osm_id": 262848216,
+    "tags": {
+      "access": "yes",
+      "leisure": "playground",
+      "toilets:wheelchair": "yes",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Historischer Wagen Hafenbahn",
+    "lat": 50.0968843,
+    "lon": 8.6537578,
+    "category": "park",
+    "distance_m": 88451,
+    "osm_type": "node",
+    "osm_id": 10675910502,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Jardin pédagogique du LFVH",
+    "lat": 50.1353546,
+    "lon": 8.6065675,
+    "category": "park",
+    "distance_m": 88895,
+    "osm_type": "node",
+    "osm_id": 10942136576,
+    "tags": {
+      "addr:city": "Frankfurt am Main",
+      "addr:postcode": "60488",
+      "addr:street": "Ferdinand-Kramer-Straße",
+      "leisure": "park",
+      "opening_hours": "24/7",
+      "operator": "LFVH",
+      "operator:type": "private_non_profit"
+    }
+  },
+  {
+    "name": "Grünflächenstück Bergahorn",
+    "lat": 50.6765669,
+    "lon": 10.9220088,
+    "category": "park",
+    "distance_m": 88993,
+    "osm_type": "node",
+    "osm_id": 12441764958,
+    "tags": {
+      "leisure": "park",
+      "operator": "WEG Schortestraße 1a - c",
+      "operator:type": "private"
+    }
+  },
+  {
+    "name": "Schloss Weißenbrunn",
+    "lat": 50.0782016,
+    "lon": 10.6931501,
+    "category": "castle",
+    "distance_m": 89348,
+    "osm_type": "node",
+    "osm_id": 874404288,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q1496606",
+      "wikipedia": "de:Schloss Weißenbrunn (Ebern)"
+    }
+  },
+  {
+    "name": "Tiergarten",
+    "lat": 49.754283,
+    "lon": 9.8425585,
+    "category": "garden",
+    "distance_m": 89431,
+    "osm_type": "node",
+    "osm_id": 301802245,
+    "tags": {
+      "created_by": "Potlatch 0.10c",
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Collenburg",
+    "lat": 49.7736285,
+    "lon": 9.3545335,
+    "category": "castle",
+    "distance_m": 89475,
+    "osm_type": "node",
+    "osm_id": 828691370,
+    "tags": {
+      "alt_name": "Kollenburg",
+      "castle_type": "defensive",
+      "ele": "195",
+      "historic": "castle",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q1109322",
+      "wikipedia": "de:Collenburg"
+    }
+  },
+  {
+    "name": "Schloss Reckenberg",
+    "lat": 51.15539,
+    "lon": 8.8322865,
+    "category": "castle",
+    "distance_m": 89549,
+    "osm_type": "node",
+    "osm_id": 701811130,
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q2243080"
+    }
+  },
+  {
+    "name": "Transition Town Schaugarten",
+    "lat": 51.3488272,
+    "lon": 9.8566714,
+    "category": "garden",
+    "distance_m": 89559,
+    "osm_type": "node",
+    "osm_id": 3571432493,
+    "tags": {
+      "identity": "solidarity_economy;permaculture;demonetized_economy;commons;subsistence_economy",
+      "interaction": "diy_and_dit;sharing",
+      "leisure": "garden",
+      "organic": "only",
+      "provides": "food+drink;participation;community"
+    }
+  },
+  {
+    "name": "Töpfermuseum",
+    "lat": 49.9727622,
+    "lon": 8.7945892,
+    "category": "museum",
+    "distance_m": 89822,
+    "osm_type": "node",
+    "osm_id": 36742694,
+    "tags": {
+      "tourism": "museum",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "name": "Kalkofen Marienhagen",
+    "lat": 51.2011144,
+    "lon": 8.9119895,
+    "category": "ruins",
+    "distance_m": 89963,
+    "osm_type": "node",
+    "osm_id": 317617975,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Wasserburg Ufhoven",
+    "lat": 51.1003509,
+    "lon": 10.6259326,
+    "category": "castle",
+    "distance_m": 90414,
+    "osm_type": "node",
+    "osm_id": 611648313,
+    "tags": {
+      "castle_type": "defensive",
+      "castle_type:de": "burg",
+      "historic": "castle",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "name": "Heimatmuseum Eschborn",
+    "lat": 50.1437188,
+    "lon": 8.5684429,
+    "category": "museum",
+    "distance_m": 90741,
+    "osm_type": "node",
+    "osm_id": 268714032,
+    "tags": {
+      "addr:city": "Eschborn",
+      "addr:country": "DE",
+      "addr:housenumber": "1",
+      "addr:postcode": "65760",
+      "addr:street": "Eschenplatz",
+      "tourism": "museum",
+      "website": "https://www.eschborn.de/stadt-kultur-und-tourismusinformationen/stadtmuseum/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Teufelstein",
+    "lat": 50.1379013,
+    "lon": 10.7827202,
+    "category": "ruins",
+    "distance_m": 90993,
+    "osm_type": "node",
+    "osm_id": 430275675,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Fürstlicher Tiergarten Braunfels",
+    "lat": 50.5042124,
+    "lon": 8.3898556,
+    "category": "zoo",
+    "distance_m": 91079,
+    "osm_type": "way",
+    "osm_id": 77827816,
+    "tags": {
+      "addr:city": "Braunfels",
+      "addr:country": "DE",
+      "addr:housenumber": "26",
+      "addr:postcode": "35619",
+      "addr:street": "Tiergartenstraße",
+      "fee": "no",
+      "opening_hours": "Mo-Su 10:00-18:00",
+      "phone": "+49 6442 5002",
+      "tourism": "zoo",
+      "website": "https://schloss-braunfels.de/forsthaus-tiergarten/",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Burggarten",
+    "lat": 50.5140241,
+    "lon": 8.3883289,
+    "category": "garden",
+    "distance_m": 91121,
+    "osm_type": "node",
+    "osm_id": 633491398,
+    "tags": {
+      "access": "private",
+      "leisure": "garden"
+    }
+  },
+  {
+    "name": "Spielplatz im Ahnepark",
+    "lat": 51.3619488,
+    "lon": 9.4620822,
+    "category": "playground",
+    "distance_m": 91361,
+    "osm_type": "node",
+    "osm_id": 278280028,
+    "tags": {
+      "access": "yes",
+      "leisure": "playground",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Rauch Zoo",
+    "lat": 49.7600299,
+    "lon": 9.3291305,
+    "category": "zoo",
+    "distance_m": 91411,
+    "osm_type": "node",
+    "osm_id": 364843103,
+    "tags": {
+      "created_by": "Potlatch 0.10f",
+      "tourism": "zoo",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Spielplatz Schloßwiese",
+    "lat": 49.7949389,
+    "lon": 9.1628686,
+    "category": "playground",
+    "distance_m": 91722,
+    "osm_type": "node",
+    "osm_id": 268144472,
+    "tags": {
+      "access": "yes",
+      "bicycle": "no",
+      "dog": "no",
+      "leisure": "playground",
+      "opening_hours": "08:00-20:00",
+      "surface": "grass"
+    }
+  },
+  {
+    "name": "Wildpark Schloss Tambach",
+    "lat": 50.225706,
+    "lon": 10.8709799,
+    "category": "zoo",
+    "distance_m": 92122,
+    "osm_type": "way",
+    "osm_id": 28108407,
+    "tags": {
+      "opening_hours": "08:00-18:00",
+      "tourism": "zoo",
+      "website": "https://www.wildpark-tambach.de/",
+      "wikidata": "Q2570849",
+      "wikipedia": "de:Wildpark Tambach",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Reinsburg",
+    "lat": 50.7693776,
+    "lon": 10.9389177,
+    "category": "castle",
+    "distance_m": 92244,
+    "osm_type": "node",
+    "osm_id": 312069595,
+    "tags": {
+      "building:condition": "completely_ruinous",
+      "castle_type": "defensive",
+      "castle_type:de": "burg",
+      "ele": "604",
+      "historic": "castle",
+      "natural": "peak",
+      "ruins": "yes",
+      "wikidata": "Q2141716",
+      "wikipedia": "de:Reinsburg"
+    }
+  },
+  {
+    "name": "Rothhof, Nr. 25",
+    "lat": 50.2164058,
+    "lon": 10.8669734,
+    "category": "ruins",
+    "distance_m": 92281,
+    "osm_type": "node",
+    "osm_id": 746505340,
+    "tags": {
+      "historic": "ruins",
+      "information": "guidepost",
+      "place": "locality",
+      "tourism": "information",
+      "wikidata": "Q21039828",
+      "wikipedia": "de:Rothhof (Weitramsdorf)"
+    }
+  },
+  {
+    "name": "Burgruine Stollburg",
+    "lat": 49.8748968,
+    "lon": 10.4283617,
+    "category": "castle",
+    "distance_m": 92325,
+    "osm_type": "node",
+    "osm_id": 308040418,
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "wikidata": "Q1015536"
+    }
+  },
+  {
+    "name": "Burg Altweilnau",
+    "lat": 50.315596,
+    "lon": 8.4201422,
+    "category": "castle",
+    "distance_m": 92750,
+    "osm_type": "node",
+    "osm_id": 278117219,
+    "tags": {
+      "castle:tower": "yes",
+      "height": "17.6",
+      "historic": "castle",
+      "man_made": "tower",
+      "ruins": "yes",
+      "tourism": "viewpoint",
+      "tower:type": "defensive",
+      "wheelchair": "no",
+      "wikidata": "Q1010777",
+      "wikipedia": "de:Burg Altweilnau"
+    }
+  },
+  {
+    "name": "Ruine Rotenhan",
+    "lat": 50.1146874,
+    "lon": 10.7920375,
+    "category": "castle",
+    "distance_m": 92903,
+    "osm_type": "node",
+    "osm_id": 309323303,
+    "tags": {
+      "castle_type": "defensive",
+      "geological": "geotope",
+      "historic": "castle",
+      "official_name": "Burgruine Rotenhan nordöstlich von Rotenhan",
+      "protect_class": "7",
+      "protection_title": "Geotop",
+      "ref:DE-BY": "674G001",
+      "ruins": "yes",
+      "short_protection_title": "Geotop",
+      "wikidata": "Q885093",
+      "wikimedia_commons": "Category:Burg Rotenhan",
+      "wikipedia": "de:Burg Rotenhan"
+    }
+  },
+  {
+    "name": "Kalkofen",
+    "lat": 51.2580958,
+    "lon": 8.9662325,
+    "category": "ruins",
+    "distance_m": 93017,
+    "osm_type": "node",
+    "osm_id": 362783665,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Alte Burg",
+    "lat": 50.1334991,
+    "lon": 10.8117103,
+    "category": "castle",
+    "distance_m": 93020,
+    "osm_type": "node",
+    "osm_id": 427650473,
+    "tags": {
+      "castle_type": "defensive",
+      "geological": "geotope",
+      "historic": "castle",
+      "protect_class": "7",
+      "protection_title": "Geotop",
+      "ref:DE-BY": "674G002",
+      "ruins": "yes",
+      "short_protection_title": "Geotop",
+      "wikidata": "Q98494969",
+      "wikimedia_commons": "Category:Alte Burg (Buch)"
+    }
+  },
+  {
+    "name": "Burgstall Gutenfels",
+    "lat": 50.1361314,
+    "lon": 10.8148948,
+    "category": "castle",
+    "distance_m": 93069,
+    "osm_type": "node",
+    "osm_id": 930442843,
+    "tags": {
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q1015758"
+    }
+  },
+  {
+    "name": "Falkenhof",
+    "lat": 50.2313004,
+    "lon": 8.4574884,
+    "category": "zoo",
+    "distance_m": 93443,
+    "osm_type": "way",
+    "osm_id": 128161262,
+    "tags": {
+      "fee": "yes",
+      "phone": "+49 6174 7545",
+      "tourism": "zoo",
+      "website": "https://www.falknerei-feldberg.de/",
+      "wheelchair": "limited",
+      "zoo": "falconry"
+    }
+  },
+  {
+    "name": "Märchengarten",
+    "lat": 49.7684567,
+    "lon": 10.1529239,
+    "category": "park",
+    "distance_m": 93454,
+    "osm_type": "node",
+    "osm_id": 12103941276,
+    "tags": {
+      "leisure": "park",
+      "operator": "Heike Appold",
+      "operator:type": "private"
+    }
+  },
+  {
+    "name": "Kobelt-Zoo",
+    "lat": 50.0818074,
+    "lon": 8.5828557,
+    "category": "zoo",
+    "distance_m": 93561,
+    "osm_type": "way",
+    "osm_id": 67261402,
+    "tags": {
+      "barrier": "fence",
+      "email": "kobelt-zoo@web.de",
+      "opening_hours": "May-Sep: Sa 14:00-19:00, May-Sep: Su,PH 10:00-19:00; easter + 39 days off",
+      "phone": "+49 69 35353047",
+      "tourism": "zoo",
+      "website": "https://www.kobelt-zoo.de/",
+      "wheelchair": "yes",
+      "wikipedia": "de:Wilhelm Kobelt (Zoologe)#Kobeltruhe und Kobelt-Zoo"
+    }
+  },
+  {
+    "name": "Opel-Zoo",
+    "lat": 50.1842973,
+    "lon": 8.4883987,
+    "category": "zoo",
+    "distance_m": 93617,
+    "osm_type": "way",
+    "osm_id": 14257963,
+    "tags": {
+      "alt_name": "Opelzoo",
+      "barrier": "fence",
+      "fee": "yes",
+      "fence_type": "metal",
+      "opening_hours": "Mo-Su 09:00-19:00",
+      "tourism": "zoo",
+      "website": "https://www.opel-zoo.de/",
+      "wheelchair": "limited",
+      "wikidata": "Q2025028",
+      "wikipedia": "de:Opel-Zoo"
+    }
+  },
+  {
+    "name": "Burgruine Hattstein",
+    "lat": 50.259342,
+    "lon": 8.4351766,
+    "category": "castle",
+    "distance_m": 93758,
+    "osm_type": "node",
+    "osm_id": 277707296,
+    "tags": {
+      "historic": "castle",
+      "wheelchair": "no",
+      "wikidata": "Q1012211",
+      "wikimedia_commons": "Category:Burg Hattstein",
+      "wikipedia": "de:Burgruine Hattstein"
+    }
+  },
+  {
+    "name": "Burgstall",
+    "lat": 50.1543696,
+    "lon": 10.8469609,
+    "category": "ruins",
+    "distance_m": 94068,
+    "osm_type": "node",
+    "osm_id": 410658356,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Burg Nürings",
+    "lat": 50.1895713,
+    "lon": 8.4759988,
+    "category": "castle",
+    "distance_m": 94153,
+    "osm_type": "node",
+    "osm_id": 264604482,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "wheelchair": "no",
+      "wikidata": "Q1013358",
+      "wikipedia": "de:Burg Nürings"
+    }
+  },
+  {
+    "name": "Kinderspielplatz",
+    "lat": 51.3986073,
+    "lon": 9.6261132,
+    "category": "park",
+    "distance_m": 94263,
+    "osm_type": "node",
+    "osm_id": 6499762579,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Obermühle",
+    "lat": 50.1922626,
+    "lon": 8.4711848,
+    "category": "ruins",
+    "distance_m": 94333,
+    "osm_type": "node",
+    "osm_id": 611814234,
+    "tags": {
+      "historic": "ruins",
+      "man_made": "watermill",
+      "note": "Nicht mehr vorhanden.",
+      "source": "historische Aufzeichnungen 700 Jahre Königstein"
+    }
+  },
+  {
+    "name": "Untermühle",
+    "lat": 50.1920299,
+    "lon": 8.4703396,
+    "category": "ruins",
+    "distance_m": 94398,
+    "osm_type": "node",
+    "osm_id": 248775056,
+    "tags": {
+      "historic": "ruins",
+      "man_made": "watermill",
+      "note": "Nicht mehr vorhanden nach Restaurierung des Gebäudes. Nur das ehemalige Mühlengebäude steht noch.",
+      "source": "historische Aufzeichnungen 700 Jahre Königstein"
+    }
+  },
+  {
+    "name": "Tierpark Fasanerie",
+    "lat": 50.8201023,
+    "lon": 10.9489675,
+    "category": "zoo",
+    "distance_m": 94509,
+    "osm_type": "way",
+    "osm_id": 30245135,
+    "tags": {
+      "addr:city": "Arnstadt",
+      "addr:housenumber": "5",
+      "addr:postcode": "99310",
+      "addr:street": "An der Eremitage",
+      "opening_hours": "09:00-18:00",
+      "phone": "+49 3628 602068",
+      "toilets:wheelchair": "no",
+      "tourism": "zoo",
+      "website": "https://www.arnstadt.de/index.php?structureId=108&action=showCard&id=5128&lid=80",
+      "wheelchair": "limited",
+      "wheelchair:description": "Auf dem Gelände des Tierparks befinden sich auch Sportgeräte für Rollstuhlfahrer. Nur teilweise rollstuhlgerecht, da keine Behindertentoiletten.",
+      "wikidata": "Q12357003"
+    }
+  },
+  {
+    "name": "Modellflugplatz",
+    "lat": 49.9411362,
+    "lon": 8.7489335,
+    "category": "park",
+    "distance_m": 94621,
+    "osm_type": "node",
+    "osm_id": 13663439501,
+    "tags": {
+      "check_date": "2026-03-19",
+      "leisure": "park",
+      "name:en": "Model aircraft airfield"
+    }
+  },
+  {
+    "name": "Zeppelin-Museum Zeppelinheim",
+    "lat": 50.0349774,
+    "lon": 8.6144989,
+    "category": "museum",
+    "distance_m": 94797,
+    "osm_type": "node",
+    "osm_id": 32548136,
+    "tags": {
+      "check_date:opening_hours": "2025-08-12",
+      "email": "vorstand@zeppelin-luftschiff-verein.de",
+      "fax": "+49 69 694390",
+      "fee": "no",
+      "museum": "transport",
+      "opening_hours": "Fr 14:00-17:00; Sa,Su,PH 11:00-17:00",
+      "operator": "Stadt Neu-Isenburg; Verein für Zeppelin-Luftschiffahrt Zeppelinheim e. V.",
+      "subject": "history",
+      "tourism": "museum",
+      "website": "https://www.zeppelin-museum-zeppelinheim.de/",
+      "wheelchair": "yes",
+      "wikidata": "Q191399",
+      "wikimedia_commons": "Category:Zeppelin Museum Zeppelinheim",
+      "wikipedia": "de:Zeppelin-Museum Zeppelinheim"
+    }
+  },
+  {
+    "name": "Spielplatz",
+    "lat": 50.3853768,
+    "lon": 10.9954682,
+    "category": "park",
+    "distance_m": 95179,
+    "osm_type": "node",
+    "osm_id": 6056830285,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Wildpark Tiergarten Weilburg",
+    "lat": 50.486364,
+    "lon": 8.3336665,
+    "category": "zoo",
+    "distance_m": 95193,
+    "osm_type": "way",
+    "osm_id": 135168156,
+    "tags": {
+      "barrier": "wall",
+      "opening_hours": "Mar-Oct Mo-Su,PH 09:00-18:00; Nov-Feb Mo-Su,PH 09:00-16:30",
+      "tourism": "zoo",
+      "website": "https://www.wildpark-weilburg.de/",
+      "wikidata": "Q1478370",
+      "wikipedia": "de:Wildpark Tiergarten Weilburg",
+      "zoo": "wildlife_park"
+    }
+  },
+  {
+    "name": "Parkanlage Unteres Schloß",
+    "lat": 49.6956972,
+    "lon": 9.599418,
+    "category": "park",
+    "distance_m": 95314,
+    "osm_type": "node",
+    "osm_id": 7178195122,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Burgruine Königstein",
+    "lat": 50.1825059,
+    "lon": 8.4609769,
+    "category": "castle",
+    "distance_m": 95458,
+    "osm_type": "node",
+    "osm_id": 66804770,
+    "tags": {
+      "addr:city": "Königstein im Taunus",
+      "addr:postcode": "61462",
+      "addr:street": "Burgweg",
+      "alt_name": "Burg Königstein",
+      "castle_type": "defensive",
+      "castle_type:de": "burg",
+      "description": "Historische Daten: Erste Erwähnung um 1000. Am 10. Sep. 1796 zerstörten die Franzosen die Burg. Seit 1922 im Besitz der Stadt Königstein.",
+      "fee": "yes",
+      "historic": "castle",
+      "opening_hours": "Apr-Oct: PH,Mo-Su 10:00-19:00; Nov-Mar: Sa,Su 10:00-17:00",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "website": "https://königstein-erleben.de/die-burgen/",
+      "wheelchair": "limited",
+      "wheelchair:description": "Die Burg befindet sich auf dem Burgberg, der Aufstieg ist ungepflastert, teilweise steil, aber ohne Stufen",
+      "wikidata": "Q1012780",
+      "wikimedia_commons": "Category:Burg Königstein im Taunus",
+      "wikipedia": "de:Burg Königstein"
+    }
+  },
+  {
+    "name": "Itzanlage",
+    "lat": 50.2630955,
+    "lon": 10.9625186,
+    "category": "playground",
+    "distance_m": 96631,
+    "osm_type": "node",
+    "osm_id": 251000984,
+    "tags": {
+      "leisure": "playground",
+      "max_age": "14",
+      "opening_hours": "Mar-Oct: Mo-Sa 07:00-21:00; Nov-Feb: Mo-Sa 09:00-18:00; Su 09:00-18:00",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Burgruine Schartenberg",
+    "lat": 51.3907298,
+    "lon": 9.3075127,
+    "category": "ruins",
+    "distance_m": 96827,
+    "osm_type": "node",
+    "osm_id": 484213352,
+    "tags": {
+      "access": "yes",
+      "alt_name": "Schartenburg",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "wikidata": "Q1015503",
+      "wikipedia": "de:Burgruine Schartenberg"
+    }
+  },
+  {
+    "name": "Alte Schäferei",
+    "lat": 50.2315678,
+    "lon": 10.9488123,
+    "category": "museum",
+    "distance_m": 96973,
+    "osm_type": "node",
+    "osm_id": 387871454,
+    "tags": {
+      "ref:isil": "DE-MUS-176810",
+      "tourism": "museum",
+      "website": "http://www.geraetemuseum-ahorn.de/",
+      "wikidata": "Q1515980",
+      "wikipedia": "de:Gerätemuseum des Coburger Landes"
+    }
+  },
+  {
+    "name": "Centgrafenkapelle",
+    "lat": 49.715462,
+    "lon": 9.2859406,
+    "category": "ruins",
+    "distance_m": 97032,
+    "osm_type": "node",
+    "osm_id": 346694575,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Eichsfeldmuseum",
+    "lat": 51.3780665,
+    "lon": 10.1362316,
+    "category": "museum",
+    "distance_m": 97395,
+    "osm_type": "node",
+    "osm_id": 270777666,
+    "tags": {
+      "fee": "yes",
+      "operator": "Stadt Heilbad Heiligenstadt",
+      "tourism": "museum",
+      "wheelchair": "yes",
+      "wikidata": "Q20482100"
+    }
+  },
+  {
+    "name": "Serpentarium Calden",
+    "lat": 51.4042275,
+    "lon": 9.358132,
+    "category": "zoo",
+    "distance_m": 97402,
+    "osm_type": "node",
+    "osm_id": 1763837589,
+    "tags": {
+      "addr:city": "Calden",
+      "addr:housenumber": "11",
+      "addr:postcode": "34379",
+      "addr:street": "Birkenweg",
+      "tourism": "zoo",
+      "website": "http://www.serpentarium-calden.de",
+      "zoo": "reptile"
+    }
+  },
+  {
+    "name": "Goldmuseum",
+    "lat": 50.4269749,
+    "lon": 11.0393422,
+    "category": "museum",
+    "distance_m": 97421,
+    "osm_type": "node",
+    "osm_id": 304624819,
+    "tags": {
+      "fee": "yes",
+      "opening_hours": "\"nach telefonischer Anmeldung\"",
+      "tourism": "museum",
+      "website": "https://www.goldmuseum.de/",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "name": "Vogelburg Weilrod",
+    "lat": 50.3311454,
+    "lon": 8.3440292,
+    "category": "zoo",
+    "distance_m": 97468,
+    "osm_type": "way",
+    "osm_id": 46175494,
+    "tags": {
+      "addr:city": "Weilrod",
+      "addr:housenumber": "1",
+      "addr:postcode": "61276",
+      "addr:street": "Vogelburg",
+      "barrier": "wall",
+      "description": "Saisonale Öffnungszeiten von 15.3. bis 31.10.",
+      "phone": "+49 6083 1040",
+      "tourism": "zoo",
+      "website": "https://www.vogelburg.de/",
+      "wheelchair": "limited",
+      "wikidata": "Q2529929",
+      "wikipedia": "de:Vogelburg",
+      "zoo": "birds"
+    }
+  },
+  {
+    "name": "Tierpark Sommerhausen",
+    "lat": 49.7055879,
+    "lon": 10.0403927,
+    "category": "zoo",
+    "distance_m": 97574,
+    "osm_type": "way",
+    "osm_id": 128844092,
+    "tags": {
+      "barrier": "fence",
+      "opening_hours:covid19": "closed",
+      "operator": "Mainfränkische Werkstätten",
+      "source:url": "http://www.tierparksommerhausen.de",
+      "toilets:wheelchair": "yes",
+      "tourism": "zoo",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Horst-Sude-Voliere",
+    "lat": 51.2702237,
+    "lon": 8.8751652,
+    "category": "zoo",
+    "distance_m": 97681,
+    "osm_type": "way",
+    "osm_id": 28670691,
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "fee": "no",
+      "opening_hours": "24/7",
+      "toilets:wheelchair": "no",
+      "tourism": "zoo",
+      "wheelchair": "limited",
+      "wheelchair:description": "rund um die Voliere verläuft ein schmaler Bretterweg, eine Stufe über Bodenniveau. Vögel können auch vom Rollstuhl aus gesehen werden",
+      "zoo": "aviary"
+    }
+  },
+  {
+    "name": "ehem. Rifle Range",
+    "lat": 49.8979946,
+    "lon": 8.7528019,
+    "category": "park",
+    "distance_m": 97954,
+    "osm_type": "node",
+    "osm_id": 6336278326,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Burg Eisenberg",
+    "lat": 51.2511393,
+    "lon": 8.8267776,
+    "category": "ruins",
+    "distance_m": 97984,
+    "osm_type": "node",
+    "osm_id": 310643465,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "image": "http://www.flickr.com/photos/33766294@N03/9978386326/",
+      "ruins": "castle",
+      "wikidata": "Q1011575",
+      "wikipedia": "de:Burg Eisenberg (Korbach)"
+    }
+  },
+  {
+    "name": "Heimatmuseum",
+    "lat": 50.0965518,
+    "lon": 8.4909038,
+    "category": "museum",
+    "distance_m": 98180,
+    "osm_type": "node",
+    "osm_id": 373765262,
+    "tags": {
+      "tourism": "museum",
+      "website": "https://zhgv.de/",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "name": "Wasserschloß",
+    "lat": 49.7066291,
+    "lon": 10.0799547,
+    "category": "castle",
+    "distance_m": 98251,
+    "osm_type": "node",
+    "osm_id": 341295054,
+    "tags": {
+      "historic": "castle",
+      "note": "ehemaliges Wasserschloß, Graben trocken, EG: kath. Kirche, OG: Künstlerwohnung.ERrgänzung: Es gibt laut Bistum WÜ keine kath Kirche in diesem Ort"
+    }
+  },
+  {
+    "name": "Streichelzoo Outdoor Zentrum Lahntal",
+    "lat": 50.5571722,
+    "lon": 8.2848038,
+    "category": "zoo",
+    "distance_m": 98300,
+    "osm_type": "node",
+    "osm_id": 2927776233,
+    "tags": {
+      "tourism": "zoo",
+      "zoo": "petting_zoo"
+    }
+  },
+  {
+    "name": "Kleintierzüchter-Vereinsgelände",
+    "lat": 50.0135022,
+    "lon": 8.5767282,
+    "category": "zoo",
+    "distance_m": 98393,
+    "osm_type": "way",
+    "osm_id": 168358984,
+    "tags": {
+      "check_date": "2023-10-11",
+      "tourism": "zoo"
+    }
+  },
+  {
+    "name": "Grube Gottesgabe",
+    "lat": 50.8428325,
+    "lon": 8.3555036,
+    "category": "ruins",
+    "distance_m": 98501,
+    "osm_type": "node",
+    "osm_id": 273705711,
+    "tags": {
+      "created_by": "Potlatch 0.9c",
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Cafe Waldfee",
+    "lat": 50.5556618,
+    "lon": 8.2791407,
+    "category": "ruins",
+    "distance_m": 98701,
+    "osm_type": "node",
+    "osm_id": 737308643,
+    "tags": {
+      "historic": "ruins"
+    }
+  },
+  {
+    "name": "Schloss Gleusdorf",
+    "lat": 50.083423,
+    "lon": 10.8599267,
+    "category": "castle",
+    "distance_m": 98853,
+    "osm_type": "node",
+    "osm_id": 304809445,
+    "tags": {
+      "castle_type": "stately",
+      "heritage": "4",
+      "heritage:operator": "BLfD",
+      "historic": "castle",
+      "ref:BLfD": "D-6-74-210-26",
+      "wikidata": "Q2241197",
+      "wikipedia": "de:Schloss Gleusdorf"
+    }
+  },
+  {
+    "name": "Burg Lichtenstein",
+    "lat": 50.6100467,
+    "lon": 8.2754366,
+    "category": "castle",
+    "distance_m": 99119,
+    "osm_type": "node",
+    "osm_id": 393953941,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q1012939"
+    }
+  },
+  {
+    "name": "Heimatmuseum",
+    "lat": 50.7737027,
+    "lon": 11.038187,
+    "category": "museum",
+    "distance_m": 99126,
+    "osm_type": "node",
+    "osm_id": 370831955,
+    "tags": {
+      "tourism": "museum"
+    }
+  },
+  {
+    "name": "Lehmgrube",
+    "lat": 51.316408,
+    "lon": 10.4142091,
+    "category": "park",
+    "distance_m": 99545,
+    "osm_type": "node",
+    "osm_id": 13161804247,
+    "tags": {
+      "leisure": "park"
+    }
+  },
+  {
+    "name": "Tierpark Hattersheim",
+    "lat": 50.0675824,
+    "lon": 8.493211,
+    "category": "zoo",
+    "distance_m": 99761,
+    "osm_type": "way",
+    "osm_id": 118966626,
+    "tags": {
+      "barrier": "fence",
+      "fee": "no",
+      "opening_hours": "24/7",
+      "operator": "Tierpark Hattersheim e. V.",
+      "tourism": "zoo",
+      "wheelchair": "yes",
+      "zoo": "petting_zoo"
+    }
+  },
+  {
+    "name": "Elfleinshäusla Dorfmuseum",
+    "lat": 49.7286987,
+    "lon": 10.2439568,
+    "category": "museum",
+    "distance_m": 100034,
+    "osm_type": "node",
+    "osm_id": 303550231,
+    "tags": {
+      "addr:city": "Rödelsee",
+      "addr:country": "DE",
+      "addr:housenumber": "18",
+      "addr:postcode": "97348",
+      "addr:street": "An den Kirchen",
+      "tourism": "museum",
+      "wikidata": "Q1328554",
+      "wikipedia": "de:Elfleins-Häusla"
+    }
+  }
+]

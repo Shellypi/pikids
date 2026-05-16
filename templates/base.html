@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}PiKids Explorer{% endblock %}</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--accent:#38bdf8;--accent2:#f472b6;--text:#e2e8f0;--muted:#94a3b8;--green:#22c55e;--red:#ef4444;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;min-height:100vh}
+.container{max-width:1200px;margin:0 auto;padding:1rem}
+header{display:flex;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid #334155;margin-bottom:1rem;flex-wrap:wrap}
+header h1{font-size:1.5rem;color:var(--accent)}
+header h1 span{font-size:1rem;color:var(--accent2)}
+nav{display:flex;gap:.5rem;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;padding:.4rem .8rem;border-radius:6px;background:#334155;font-size:.9rem}
+nav a:hover,nav a.active{background:var(--accent);color:#0f172a}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem;align-items:center}
+.filters select,.filters input{padding:.4rem .6rem;border-radius:6px;border:1px solid #334155;background:var(--card);color:var(--text);font-size:.9rem}
+.filters button{padding:.4rem .8rem;border-radius:6px;border:none;background:var(--accent);color:#0f172a;cursor:pointer;font-weight:600}
+.filters button:hover{opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.card{background:var(--card);border-radius:12px;padding:1rem;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card .cat{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--accent);margin-bottom:.3rem}
+.card h3{font-size:1.1rem;margin-bottom:.3rem}
+.card .meta{font-size:.85rem;color:var(--muted);margin-bottom:.5rem}
+.card .meta .dist{color:var(--green)}
+.card .actions{display:flex;gap:.5rem;margin-top:.8rem}
+.card .actions a,.card .actions button{font-size:.85rem;padding:.3rem .6rem;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+.card .actions .btn-primary{background:var(--accent);color:#0f172a}
+.card .actions .btn-fav{background:var(--accent2);color:#fff}
+.card .actions .btn-fav.active{background:var(--red)}
+.card .age-tags{display:flex;gap:.3rem;margin-top:.5rem;flex-wrap:wrap}
+.card .age-tags span{font-size:.75rem;padding:.15rem .4rem;border-radius:4px;background:#334155}
+.card-img{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:.5rem;background:#1e293b}
+.detail-img{width:100%;max-height:320px;object-fit:cover;border-radius:12px;margin-bottom:1rem;background:#1e293b}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+@media(max-width:800px){.detail-grid{grid-template-columns:1fr}}
+.detail-card{background:var(--card);border-radius:12px;padding:1.5rem}
+.detail-card h2{color:var(--accent);margin-bottom:.5rem}
+.detail-card .info{margin-bottom:1rem}
+.detail-card .info p{margin:.3rem 0;font-size:.9rem;color:var(--muted)}
+.detail-card .info a{color:var(--accent)}
+.image-gallery{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0;padding:.5rem;background:#0f172a;border-radius:10px}
+.gallery-main{position:relative}
+.gallery-main .detail-img{width:100%;max-height:380px;object-fit:cover;border-radius:12px;margin-bottom:.5rem;background:#1e293b;min-height:220px}
+.detail-img.no-image{display:flex;align-items:center;justify-content:center;min-height:200px;background:#1e293b;border-radius:12px}.detail-img.no-image span{font-size:5rem}
+.gallery-strip{display:flex;gap:.5rem;overflow-x:auto;padding:.5rem 0;margin-bottom:1rem}
+.gallery-thumb{flex:0 0 auto;background:none;border:none;padding:0;cursor:pointer}
+.gallery-thumb img{width:90px;height:70px;object-fit:cover;border-radius:8px;border:2px solid transparent;transition:all .15s}
+.gallery-thumb:hover img{border-color:var(--accent);transform:scale(1.05)}
+.thumb-wrap.active .gallery-thumb img{border-color:var(--accent2);box-shadow:0 0 8px rgba(250,204,21,.5)}
+.thumb-wrap{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.btn-cover{font-size:.65rem;padding:.15rem .3rem;border-radius:4px;border:none;background:var(--accent);color:#0f172a;cursor:pointer;opacity:.7;transition:opacity .15s}
+.btn-cover:hover{opacity:1}
+#map{height:400px;border-radius:12px;margin-top:1rem}
+.logs{margin-top:1rem}
+.logs h3{color:var(--accent2);margin-bottom:.5rem}
+.log-item{background:#334155;border-radius:8px;padding:.8rem;margin-bottom:.5rem}
+.log-item .stars{color:var(--accent2)}
+form.log-form{display:grid;gap:.5rem;margin-top:1rem}
+form.log-form input,form.log-form select,form.log-form textarea{padding:.5rem;border-radius:6px;border:1px solid #334155;background:#0f172a;color:var(--text)}
+form.log-form button{padding:.5rem 1rem;border-radius:6px;border:none;background:var(--green);color:#fff;cursor:pointer;font-weight:600}
+.stats{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.stats .stat{background:var(--card);padding:.5rem 1rem;border-radius:8px;font-size:.9rem}
+.stats .stat b{color:var(--accent)}
+.lightbox{display:none;position:fixed;z-index:9999;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.92);align-items:center;justify-content:center;flex-direction:column}.lightbox.active{display:flex}.lightbox img{max-width:90vw;max-height:85vh;object-fit:contain;border-radius:8px}.lightbox-close{position:absolute;top:16px;right:24px;color:#fff;font-size:2.5rem;cursor:pointer;z-index:10000;line-height:1}.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:2rem;cursor:pointer;padding:1rem;user-select:none;visibility:hidden}.lightbox-prev{left:10px}.lightbox-next{right:10px}.lightbox-caption{color:var(--muted);margin-top:.5rem;font-size:.9rem;text-align:center}
+.btn-hide{font-size:.85rem;padding:.3rem .6rem;border-radius:6px;border:none;cursor:pointer;background:#475569;color:var(--text)}.btn-hide:hover{background:var(--red);color:#fff}
+.card.hidden-card{display:none}.card.hidden-visible{opacity:.35;filter:grayscale(.8)}
+</style>
+{% block head %}{% endblock %}
+</head>
+<body>
+<div class="container">
+<header>
+<h1>🦞 PiKids <span>Explorer</span></h1>
+<nav>
+<a href="/pikids/" class="{% if request.path == '/pikids/' or request.path == '/pikids' %}active{% endif %}">🏠 Liste</a>
+<a href="/pikids/map" class="{% if request.path == '/pikids/map' %}active{% endif %}">🗺️ Karte</a>
+<a href="/pikids/favorites" class="{% if request.path == '/pikids/favorites' %}active{% endif %}">⭐ Favoriten</a>
+</nav>
+</header>
+{% block content %}{% endblock %}
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+{% block scripts %}{% endblock %}
+<div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+  <span class="lightbox-close" onclick="event.stopPropagation();closeLightbox(event)">&times;</span>
+  <span class="lightbox-nav lightbox-prev" onclick="event.stopPropagation();lbPrev()">&#10094;</span>
+  <img id="lightbox-img" src="" alt="" onclick="event.stopPropagation();lbNext()">
+  <span class="lightbox-nav lightbox-next" onclick="event.stopPropagation();lbNext()">&#10095;</span>
+  <div id="lightbox-caption" class="lightbox-caption"></div>
+</div>
+<script>
+let lbImages=[],lbIndex=0;
+function openLightbox(urls,index){if(!urls.length)return;lbImages=urls;lbIndex=index||0;showLbImage();const el=document.getElementById('lightbox');el.classList.add('active');document.body.style.overflow='hidden';updateLbNav();}
+function closeLightbox(e){if(e&&e.target!==e.currentTarget&&e.target.className!=='lightbox-close')return;document.getElementById('lightbox').classList.remove('active');document.body.style.overflow='';}
+function showLbImage(){const img=document.getElementById('lightbox-img');img.src=lbImages[lbIndex].url;document.getElementById('lightbox-caption').textContent=lbImages[lbIndex].alt||'';updateLbNav();}
+function lbNext(){if(lbImages.length>1){lbIndex=(lbIndex+1)%lbImages.length;showLbImage();}else if(lbImages.length===1){closeLightbox();}}
+function lbPrev(){if(lbImages.length>1){lbIndex=(lbIndex-1+lbImages.length)%lbImages.length;showLbImage();}else if(lbImages.length===1){closeLightbox();}}
+function updateLbNav(){const n=document.querySelectorAll('.lightbox-nav');n.forEach(x=>x.style.visibility=lbImages.length>1?'visible':'hidden');}
+document.addEventListener('keydown',function(e){const lb=document.getElementById('lightbox');if(!lb.classList.contains('active'))return;if(e.key==='Escape')closeLightbox();if(e.key==='ArrowRight')lbNext();if(e.key==='ArrowLeft')lbPrev();});
+
+/* Favorites AJAX */
+async function toggleFav(pid,btn){const form=btn.closest('form');const isAdd=form.action.includes('add-favorite');const url=form.action;try{await fetch(url,{method:'POST',headers:{'X-Requested-With':'XMLHttpRequest'}});if(isAdd){btn.textContent='❌ Favorit';btn.classList.add('active');form.action=url.replace('add-favorite','remove-favorite');}else{btn.textContent='⭐ Favorit';btn.classList.remove('active');form.action=url.replace('remove-favorite','add-favorite');}}catch(e){console.error(e);}}
+
+/* Hide/Show via DB */
+let hiddenFromDB=new Set();
+function isHidden(pid){return hiddenFromDB.has(pid);}
+async function toggleHide(pid,btn){try{const r=await fetch('/pikids/toggle-hide/'+pid,{method:'POST',headers:{'X-Requested-With':'XMLHttpRequest'}});const j=await r.json();if(j.hidden){hiddenFromDB.add(pid);btn.textContent='👁 Zeigen';btn.classList.add('hidden');}else{hiddenFromDB.delete(pid);btn.textContent='🙈 Ausblenden';btn.classList.remove('hidden');}applyHiddenCards();}catch(e){console.error(e);}}
+async function fetchHidden(){try{const r=await fetch('/pikids/hidden-ids');const ids=await r.json();hiddenFromDB=new Set(ids);applyHiddenCards();}catch(e){console.error(e);}}
+function applyHiddenCards(){const showAll=!!document.getElementById('show-hidden')?.checked;document.querySelectorAll('[data-place-id]').forEach(card=>{const pid=parseInt(card.dataset.placeId);const hidden=isHidden(pid);if(hidden){card.classList.add('hidden-visible');if(!showAll)card.classList.add('hidden-card');}else{card.classList.remove('hidden-visible','hidden-card');}});}
+function updateShowHiddenToggle(){const cb=document.getElementById('show-hidden');if(cb){cb.addEventListener('change',()=>{const url=new URL(window.location.href);if(cb.checked)url.searchParams.set('show_hidden','1');else url.searchParams.delete('show_hidden');window.location.href=url;});}}
+document.addEventListener('DOMContentLoaded',function(){fetchHidden();applyHiddenCards();updateShowHiddenToggle();});
+
+</script>
+</body>
+</html>

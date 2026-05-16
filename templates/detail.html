@@ -1,0 +1,164 @@
+{% extends "base.html" %}
+{% block title %}{{ place.name }} - PiKids{% endblock %}
+{% block content %}
+<div class="detail-grid">
+  <div class="detail-card">
+    <div class="cat">{{ place.category|capitalize }}</div>
+    {% if images %}
+    <div class="gallery-main">
+      <img id="main-image" class="detail-img" src="{{ images[0].url }}" alt="{{ images[0].alt or place.name }}" loading="eager" style="cursor:pointer" onclick="openLightbox(detailImages, 0)">
+      {% if images|length > 1 %}
+      <div class="gallery-strip">
+        {% for img in images %}
+        <div class="thumb-wrap{% if loop.first %} active{% endif %}" data-url="{{ img.url }}"
+             onclick="setMainImage(this, '{{ img.url|replace("'","\\'") }}', '{{ (img.alt or place.name)|replace("'","\\'") }}')">
+          <button class="gallery-thumb">
+            <img src="{{ img.url }}" alt="{{ img.alt or place.name }}" loading="lazy"
+                 onclick="event.stopPropagation();openLightbox(detailImages,{{ loop.index0 }})">
+          </button>
+          <form method="post" action="/pikids/set-cover/{{ place.id }}"
+                style="margin:0"
+                onsubmit="event.preventDefault();setCoverAjax(this);">
+            <input type="hidden" name="url" value="{{ img.url }}">
+            <button type="submit" class="btn-cover">★ Titel</button>
+          </form>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    {% else %}
+    <div class="detail-img no-image" style="cursor:pointer" onclick="openLightbox([],0)">
+      <span>{{ {'zoo':'🦁','museum':'🎨','science':'🔬','aviation':'✈️','castle':'🏰','ruins':'🗿','park':'🌳','playground':'🛝','garden':'🌻','swimming':'🏊','water_park':'💦','climbing':'🧗','indoor_play':'🏠','youth_centre':'🧑‍🤝‍🧑'}.get(place.category,'📍') }}</span>
+    </div>
+    {% endif %}
+    <h2>{{ place.name }}</h2>
+    <div class="info">
+      <p>📏 <b>{{ "%.1f"|format(place.distance_m/1000) }} km</b> von Fulda</p>
+      <p>👶 Empfohlenes Alter: <b>{{ place.min_age }}-{{ place.max_age }} Jahre</b></p>
+      {% if place.lat and place.lon %}
+      <p>📍 Koordinaten: {{ "%.4f"|format(place.lat) }}, {{ "%.4f"|format(place.lon) }}</p>
+      {% endif %}
+      {% if place.website %}
+      <p>🌐 <a href="{{ place.website }}" target="_blank">Webseite besuchen</a></p>
+      {% endif %}
+      {% if place.osm_link %}
+      <p>🗺️ <a href="{{ place.osm_link }}" target="_blank">OpenStreetMap</a></p>
+      {% endif %}
+      {% if place.google_maps_link %}
+      <p>🚗 <a href="{{ place.google_maps_link }}" target="_blank">Google Maps Navigation</a></p>
+      {% endif %}
+    </div>
+    {% if place.description %}
+    <div style="background:#334155;padding:.8rem;border-radius:8px;margin:1rem 0">
+      <h4 style="color:var(--accent);margin-bottom:.3rem">ℹ️ Beschreibung</h4>
+      <p style="white-space:pre-wrap;font-size:.9rem">{{ place.description }}</p>
+    </div>
+    {% endif %}
+    <div class="actions">
+      {% if is_fav %}
+      <form method="post" action="/pikids/remove-favorite/{{ place.id }}">
+        <button type="submit" class="btn-fav active">❌ Aus Favoriten entfernen</button>
+      </form>
+      {% else %}
+      <form method="post" action="/pikids/add-favorite/{{ place.id }}">
+        <button type="submit" class="btn-fav">⭐ Zu Favoriten hinzufügen</button>
+      </form>
+      {% endif %}
+      <a href="/pikids/" class="btn-primary">🔙 Zurück zur Liste</a>
+    </div>
+  </div>
+
+  <div class="detail-card">
+    <h3 style="color:var(--accent)">🗺️ Lage</h3>
+    <div id="detail-map" style="height:300px;border-radius:12px"></div>
+
+    <div class="logs">
+      <h3>📝 Besuchs-Logs ({{ logs|length }})</h3>
+      {% for log in logs %}
+        <div class="log-item">
+          <p>📅 {{ log.visit_date or 'Datum unbekannt' }} | 👶 {{ log.kids_age or 'Alter unbekannt' }}</p>
+          {% if log.rating %}
+          <p class="stars">{{ '⭐' * log.rating }}</p>
+          {% endif %}
+          {% if log.notes %}
+          <p>{{ log.notes }}</p>
+          {% endif %}
+          <form method="post" action="/pikids/delete-log/{{ log.id }}" style="margin-top:.5rem">
+            <button type="submit" style="font-size:.75rem;padding:.2rem .5rem;background:var(--red);color:#fff;border:none;border-radius:4px;cursor:pointer">🗑️ Löschen</button>
+          </form>
+        </div>
+      {% else %}
+        <p style="color:var(--muted)">Noch keine Logs. Schreib den ersten! 🦞</p>
+      {% endfor %}
+    </div>
+
+    <form class="log-form" method="post" action="/pikids/add-log/{{ place.id }}">
+      <h4 style="color:var(--accent2)">➕ Neuer Log</h4>
+      <input type="date" name="visit_date" placeholder="Besuchsdatum">
+      <select name="rating">
+        <option value="">Bewertung</option>
+        <option value="5">⭐⭐⭐⭐⭐</option>
+        <option value="4">⭐⭐⭐⭐</option>
+        <option value="3">⭐⭐⭐</option>
+        <option value="2">⭐⭐</option>
+        <option value="1">⭐</option>
+      </select>
+      <input type="text" name="kids_age" placeholder="Kinderalter (z.B. 3 und 6)">
+      <textarea name="notes" rows="3" placeholder="Notizen, Erfahrungen, Tipps..."></textarea>
+      <button type="submit">💾 Speichern</button>
+    </form>
+
+    {% if nearby %}
+    <div style="margin-top:1.5rem">
+      <h4 style="color:var(--accent)">🏕️ In der Nähe</h4>
+      {% for n in nearby %}
+      <p style="font-size:.85rem">
+        <a href="/pikids/place/{{ n.id }}" style="color:var(--text)">{{ n.name }}</a>
+        <span style="color:var(--muted)"> — {{ "%.1f"|format(n.distance_m/1000) }} km</span>
+      </p>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+const detailImages=[
+{% for img in images %}{url:'{{ img.url|replace("'","\\\\'") }}',alt:'{{ (img.alt or place.name)|replace("'","\\\\'") }}'}{% if not loop.last %},{% endif %}
+{% endfor %}
+];
+function setMainImage(wrap, url, alt) {
+  const main = document.getElementById('main-image');
+  if (!main) return;
+  main.src = url;
+  main.alt = alt;
+  document.querySelectorAll('.thumb-wrap').forEach(b => b.classList.remove('active'));
+  wrap.classList.add('active');
+}
+async function setCoverAjax(form) {
+  try {
+    const url = form.action;
+    const data = new URLSearchParams(new FormData(form));
+    const r = await fetch(url, {method:'POST', body:data, headers:{'X-Requested-With':'XMLHttpRequest'}});
+    const j = await r.json();
+    if (j.status === 'ok') {
+      const main = document.getElementById('main-image');
+      if (main) { main.src = j.url; }
+      form.querySelector('.btn-cover').textContent = '✅ Titel';
+      setTimeout(() => { form.querySelector('.btn-cover').textContent = '★ Titel'; }, 1500);
+    }
+  } catch(e) { console.error(e); }
+}
+
+const map = L.map('detail-map').setView([{{ place.lat or 50.55 }}, {{ place.lon or 9.68 }}], 14);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OSM'
+}).addTo(map);
+{% if place.lat and place.lon %}
+L.marker([{{ place.lat }}, {{ place.lon }}]).addTo(map)
+  .bindPopup('<b>{{ place.name }}</b><br>{{ place.category|capitalize }}');
+{% endif %}
+</script>
+{% endblock %}
