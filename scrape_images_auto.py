@@ -82,6 +82,24 @@ def extract_meta(soup, keys):
                 return el["content"].strip()
     return None
 
+def is_trash_url(url):
+    """Filtert Layout-Icons, Social-Media-Logos und Navigations-Grafiken."""
+    return any(s in url.lower() for s in (
+        "logo", "icon", "banner", "avatar", "sprite", "emoji", "placeholder",
+        "widget", "tracking", "pixel",
+        "/kontakt", "/kontakte", "kontaktfeld",
+        "/buecher", "/bücher", "/buch",
+        "/karriere", "/jobs", "/stellen",
+        "/kalender", "/calendar", "/termin", "/termine",
+        "/social", "/share", "/sharing",
+        "/layoutbild", "/layout/", "/layoutbilder/",
+        "person.svg", "person_", "person-",
+        "/pdf", ".pdf",
+        "/download",
+        "facebook", "instagram", "twitter", "youtube", "whatsapp",
+        "xing", "linkedin", "pinterest", "tiktok",
+    ))
+
 def extract_images(soup, base_url):
     images = []
     seen = set()
@@ -120,9 +138,9 @@ def extract_images(soup, base_url):
                 continue
             src = urljoin(base_url, src)
             parsed = urlparse(src)
-            if parsed.path.endswith((".svg", ".gif", ".ico")):
+            if any(s in src.lower() for s in (".svg", ".gif", ".ico")):
                 continue
-            if any(s in src.lower() for s in ("logo", "icon", "banner", "avatar", "sprite", "emoji", "placeholder", "widget", "tracking", "pixel")):
+            if is_trash_url(src):
                 continue
             if src not in seen and len(images) < 12:
                 seen.add(src)
@@ -139,9 +157,9 @@ def extract_images(soup, base_url):
             if not src:
                 continue
             src = urljoin(base_url, src)
-            if src in seen:
+            if any(s in src.lower() for s in (".svg", ".gif", ".ico")):
                 continue
-            if any(s in src.lower() for s in (".svg", ".gif", ".ico", "logo", "icon", "banner", "sprite", "emoji", "placeholder")):
+            if is_trash_url(src):
                 continue
             w = img.get("width")
             h = img.get("height")
